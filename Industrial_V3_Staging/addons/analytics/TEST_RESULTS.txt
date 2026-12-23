@@ -1,0 +1,48 @@
+test_above_range_not_fault (test_analytics.CurrentTests.test_above_range_not_fault) ... ok
+test_bad_boolean (test_analytics.CurrentTests.test_bad_boolean) ... ok
+test_bad_missing_key (test_analytics.CurrentTests.test_bad_missing_key) ... ok
+test_bad_nan (test_analytics.CurrentTests.test_bad_nan) ... ok
+test_below_range (test_analytics.CurrentTests.test_below_range) ... ok
+test_future_dated (test_analytics.CurrentTests.test_future_dated) ... ok
+test_missing_phase (test_analytics.CurrentTests.test_missing_phase) ... ok
+test_no_fault_bits_not_safety_claim (test_analytics.CurrentTests.test_no_fault_bits_not_safety_claim) ... ok
+test_no_recipe (test_analytics.CurrentTests.test_no_recipe) ... ok
+test_observed_masks (test_analytics.CurrentTests.test_observed_masks) ... ok
+test_stale_age (test_analytics.CurrentTests.test_stale_age) ... ok
+test_stale_fault_no_current_cause (test_analytics.CurrentTests.test_stale_fault_no_current_cause) ... ok
+test_stale_flag (test_analytics.CurrentTests.test_stale_flag) ... ok
+test_within_range (test_analytics.CurrentTests.test_within_range) ... ok
+test_wrong_source (test_analytics.CurrentTests.test_wrong_source) ... ok
+test_cli (test_analytics.LedgerTests.test_cli) ... ok
+test_missing_db_no_creation (test_analytics.LedgerTests.test_missing_db_no_creation) ... ok
+test_readonly_and_fingerprint (test_analytics.LedgerTests.test_readonly_and_fingerprint) ... ok
+test_abort_no_metrics (test_analytics.RecordedTests.test_abort_no_metrics) ... ok
+test_bad_quantities_no_derived_metrics (test_analytics.RecordedTests.test_bad_quantities_no_derived_metrics) ... ok
+test_complete_computations (test_analytics.RecordedTests.test_complete_computations) ... ok
+test_conflicting_terminal (test_analytics.RecordedTests.test_conflicting_terminal) ... ok
+test_empty (test_analytics.RecordedTests.test_empty) ... ok
+test_event_gap_blocks_metrics (test_analytics.RecordedTests.test_event_gap_blocks_metrics) ... ok
+test_event_mask_unknown (test_analytics.RecordedTests.test_event_mask_unknown) ... ok
+test_gap_no_metrics (test_analytics.RecordedTests.test_gap_no_metrics) ... ok
+test_missing_phase_coverage (test_analytics.RecordedTests.test_missing_phase_coverage) ... ok
+test_missing_verified_start (test_analytics.RecordedTests.test_missing_verified_start) ... ok
+test_mixed_event_identity (test_analytics.RecordedTests.test_mixed_event_identity) ... ok
+test_mixed_identity (test_analytics.RecordedTests.test_mixed_identity) ... ok
+test_out_of_order (test_analytics.RecordedTests.test_out_of_order) ... ok
+test_phase_alignment_descriptive (test_analytics.RecordedTests.test_phase_alignment_descriptive) ... ok
+test_sample_rejected_unknown_state (test_analytics.RecordedTests.test_sample_rejected_unknown_state) ... ok
+test_skipped_boundary_unknown (test_analytics.RecordedTests.test_skipped_boundary_unknown) ... ok
+test_stale_no_metrics (test_analytics.RecordedTests.test_stale_no_metrics) ... ok
+test_zero_denominator (test_analytics.RecordedTests.test_zero_denominator) ... ok
+test_bad_numeric (test_analytics.ReferenceTests.test_bad_numeric) ... ok
+test_bad_schema (test_analytics.ReferenceTests.test_bad_schema) ... ok
+test_missing_historical_phases_not_imputed (test_analytics.ReferenceTests.test_missing_historical_phases_not_imputed) ... ok
+test_missing_terminal (test_analytics.ReferenceTests.test_missing_terminal) ... ok
+test_repeated_recipe (test_analytics.ReferenceTests.test_repeated_recipe) ... ok
+test_singleton_has_no_trajectory (test_analytics.ReferenceTests.test_singleton_has_no_trajectory) ... ok
+test_trace_actual_counts (test_analytics.ReferenceTests.test_trace_actual_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.100s
+
+OK

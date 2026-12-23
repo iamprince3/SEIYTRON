@@ -1,0 +1,12 @@
+test_actual_late_next_sample_marks_gap (__main__.CollectorTests.test_actual_late_next_sample_marks_gap) ... ok
+test_expired_observation_not_refreshed (__main__.CollectorTests.test_expired_observation_not_refreshed) ... ok
+test_malformed_marks_gap_immediately (__main__.CollectorTests.test_malformed_marks_gap_immediately) ... ok
+test_persistent_contention_marks_gap (__main__.CollectorTests.test_persistent_contention_marks_gap) ... ok
+test_transient_contention_does_not_fabricate_gap (__main__.CollectorTests.test_transient_contention_does_not_fabricate_gap) ... ok
+test_actual_file_read_and_size (__main__.ReaderTests.test_actual_file_read_and_size) ... ok
+test_actual_windows_atomic_replacement (__main__.ReaderTests.test_actual_windows_atomic_replacement) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.857s
+
+OK

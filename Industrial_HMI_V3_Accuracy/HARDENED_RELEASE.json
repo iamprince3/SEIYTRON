@@ -1,0 +1,33 @@
+{
+  "name": "SEIYTRON V3 hardened runtime",
+  "software_gate_pass": true,
+  "native_sha256": "C6538091A267E68A86C2F716AF3166869A01C6C79F6A63BFA458EC4E0F4CCE82",
+  "native_project_retained": true,
+  "new_offline_tests_passed": 42,
+  "transport_tests_passed": 7,
+  "existing_regression_tests_passed": 68,
+  "http_browser_checks_passed": 15,
+  "cadence_candidate_activated": false,
+  "native_qualification": "Original V3 native process model and project unchanged; separate 6-scan candidate not promoted due evidence gap. No independent WebVisu claim.",
+  "native_startup_verified": true,
+  "live_browser_verified": true,
+  "isolated_native_process_outputs_passed": 6,
+  "isolated_native_process_attempts": 6,
+  "isolated_evidence_clean": 4,
+  "isolated_evidence_held": 2,
+  "patched_reader_retest": [
+    {
+      "recipe": 1,
+      "speed": 1,
+      "batch_id": 7,
+      "native_units": 40,
+      "native_result_pass": true,
+      "ledger_eligible": true,
+      "ledger_gap": false,
+      "hold_reason": "Awaiting simulated QA review",
+      "mass_error_L": 7.629395e-06,
+      "elapsed_seconds": 151.19,
+      "pass": true
+    }
+  ]
+}

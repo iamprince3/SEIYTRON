@@ -1,0 +1,546 @@
+[
+  {
+    "id": "E01",
+    "source": "Industrial_HMI_V3_Accuracy/Evidence_Center/Final_Evidence_Center_Desktop.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1440,
+    "height": 2336,
+    "source_sha256": "aec71fc7d69f039a342abb08d85d567b5824e5429ef55c8fda63bd1e607c096f"
+  },
+  {
+    "id": "E02",
+    "source": "Industrial_HMI_V3_Accuracy/Evidence_Center/Final_Evidence_Center_Mobile.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 390,
+    "height": 3571,
+    "source_sha256": "11807501eb00d7217e2aff7f39b383401ac1d2ee4a9de4558c4af517136efda9"
+  },
+  {
+    "id": "E03",
+    "source": "Industrial_HMI_V3_Accuracy/Hardened_Live_Analytics.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1440,
+    "height": 2051,
+    "source_sha256": "09f83936b26e559b0bb379e7b654911360bcd7f4170c0246c5f393cb7bdee0f2"
+  },
+  {
+    "id": "E04",
+    "source": "Industrial_HMI_V3_Accuracy/Hardened_Live_Dashboard.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1440,
+    "height": 1651,
+    "source_sha256": "5cc01d7f494bad6e2cd80e464ea867eed10c1088dddc37f429eb84304282d8d4"
+  },
+  {
+    "id": "E05",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Plant_State_110.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "af5b744496f9ce5a9dc29b53249d7dd37e5f4ea293e98f98351a5a3fa318d170"
+  },
+  {
+    "id": "E06",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Plant_State_20.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "6604d0cd378e12bcfedcaf8ea6dd3beccf6471de24d720c3c56d86c8731a0e8f"
+  },
+  {
+    "id": "E07",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Plant_State_40.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "efa7774be35b84913763e304e64fb7b9c38b6a20e33cfe9302dca2f54b54e846"
+  },
+  {
+    "id": "E08",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Plant_State_70.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "82babc873e877e5fc784634fe19f2146eba24192a325cf064926304f65a92e58"
+  },
+  {
+    "id": "E09",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Plant_State_90.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "5b3cf5b6d78a44877e6df7898a3a07dbad472f51d3c1b6c1f549e9e95b916ec2"
+  },
+  {
+    "id": "E10",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Source_Explorer.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "e7713d7ef08a12e2e888276958522277786997c3e001243277bc9d818a851e7b"
+  },
+  {
+    "id": "E11",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Production_Complete_40.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 2231,
+    "source_sha256": "9d1c723bebceac0b36117fa1750836e20164d4dc5451ed4a4bd5b927b7fc7a18"
+  },
+  {
+    "id": "E12",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Production_Console_Idle.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 2231,
+    "source_sha256": "19667d67adf9a91190a642d2e9977d4648f78c5687cbf1ec0f1e6be9f6f4e548"
+  },
+  {
+    "id": "E13",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Production_Lock_Confirmed.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 2231,
+    "source_sha256": "6c57396bd2b0f4e306f29436f38ad0b5c1b7a3f1f30e1e8adfeea34ba2ccdda3"
+  },
+  {
+    "id": "E14",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_110.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "12255779b963869ab564c7cd102779b9c9092ac0481d741afd17d736ff015187"
+  },
+  {
+    "id": "E15",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_20.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "b62d9b7fc1b9316f4c00e8bd7f007b21f7d3756bdeae6e75031350dd11ddba8a"
+  },
+  {
+    "id": "E16",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_30.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "0aca8fc87b73f40a0aace3d018180822a22fe977590d6c37f29261b10253d85c"
+  },
+  {
+    "id": "E17",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_40.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "6b4c9756bc8fdd1c13f8ce9589044ca874b89656a6dc9ab97cd573e1496e868f"
+  },
+  {
+    "id": "E18",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_50.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "b95c5f5529f9e8fdf2105b7bc88813adc29dfa6db4f4bb30fc3a4af26c9bdde9"
+  },
+  {
+    "id": "E19",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_70.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "6215626970b12075ed55cba03b0360772060140c5da24891150a29fb8d1bfa71"
+  },
+  {
+    "id": "E20",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_80.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "258a3f107d31034aa44f819bb202eba09e954d234130f138867dfbd686602764"
+  },
+  {
+    "id": "E21",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_90.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "8eb1be320f83adc4313dc8f179ec5027dc2076c0c23c6e39df7e1cc30150bb08"
+  },
+  {
+    "id": "E22",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Production_Console_Idle.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 2231,
+    "source_sha256": "f7cce2b83a2c4f894016e4286f975c889dd52e8244018653653c9f2fde17513e"
+  },
+  {
+    "id": "E23",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Production_Lock_Confirmed.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 2231,
+    "source_sha256": "5d24f2cc02f5bdfafbe7579821b7acabdccc2e1e87ea047b76abf9c48c45ac01"
+  },
+  {
+    "id": "E24",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_110.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "f9533cdcd197e398599f0c89f3990b99fd0fecf69cdf9bd8407745ba8be9d21e"
+  },
+  {
+    "id": "E25",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_20.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "e2ee39a0642d9363f5a1d02bb62da66ac4f53b6dde69e2151710cf93af778af2"
+  },
+  {
+    "id": "E26",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_40.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "6b8aae61768fe29e9ca072b06a9efcce672edfeed6f6dcfe8923daa98897e70a"
+  },
+  {
+    "id": "E27",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_70.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "c0620779e158f52c8be355c46c10c578264198573c5d5efcb0f4edd69b0c4e81"
+  },
+  {
+    "id": "E28",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_90.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "48d3b69e0786956205e7e68d5d2e6813f1ad7261fd29cf53b60bc2d6d39a2b8e"
+  },
+  {
+    "id": "E29",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Production_Complete_40.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1407,
+    "source_sha256": "09b3da19e612740ca9a43bc03eebe658b18f141b02145d2fb85114e62c6f6fc6"
+  },
+  {
+    "id": "E30",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Production_Console_Idle.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1407,
+    "source_sha256": "85270fe1b31d90bf5e22ed1b8dc4bf0723fe8694048499458c11c2a5feaecddf"
+  },
+  {
+    "id": "E31",
+    "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Production_Lock_Confirmed.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1407,
+    "source_sha256": "126a5bb5ef5d5f1989b9c82524bd683b0d6e161658730134904985b10ce5b790"
+  },
+  {
+    "id": "E32",
+    "source": "Industrial_HMI_V3_Accuracy/Reliability_Hardening_Evidence/Final_Disconnected_Diagnostics.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1440,
+    "height": 2051,
+    "source_sha256": "d1c43ef809532a2ee1b60148a2a9a3f2f889608e1ca71503696509d043b04fa5"
+  },
+  {
+    "id": "E33",
+    "source": "Industrial_HMI_V3_Accuracy/Reliability_Hardening_Evidence/Final_Evidence_Center_Desktop.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1440,
+    "height": 2336,
+    "source_sha256": "e9eb0ace790966453aff656ca193dcb829a9639bc9fc44daccdf793ea49c84b9"
+  },
+  {
+    "id": "E34",
+    "source": "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Logistics_Separate_View.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1500,
+    "height": 2229,
+    "source_sha256": "51d2d0dd460254cbb733e1c438de81354341903bb8e0e222d90ccdc4ea216e56"
+  },
+  {
+    "id": "E35",
+    "source": "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_110.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1500,
+    "height": 1935,
+    "source_sha256": "d8b1df3f42639a6a69425c37b6a3f743f3204ba1a54dbccff8cca80b5658b91a"
+  },
+  {
+    "id": "E36",
+    "source": "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_20.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1500,
+    "height": 1935,
+    "source_sha256": "138223f131f678752c596e82c17d964fd4e16cbcc0f4d3002837bfedf3993afc"
+  },
+  {
+    "id": "E37",
+    "source": "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_40.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1500,
+    "height": 1935,
+    "source_sha256": "2e6ee6da96f7f4d7c89a25045d60dc71a56cf1114ad3d2ce471ec670d7d7af2b"
+  },
+  {
+    "id": "E38",
+    "source": "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_50.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1500,
+    "height": 1935,
+    "source_sha256": "f26be94db4535013c1858070e4c64bf2f7d45134f7b7563ce895145afa7321dc"
+  },
+  {
+    "id": "E39",
+    "source": "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_80.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1500,
+    "height": 1935,
+    "source_sha256": "9269972f0a278c3703ddaa88663636867954baebce98b73bd80229e1cf227c61"
+  },
+  {
+    "id": "E40",
+    "source": "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_90.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1500,
+    "height": 1935,
+    "source_sha256": "185d4b17460b31c6fdec115fc4ca53d42adcc00e0f5752bbc40743a5e00704d7"
+  },
+  {
+    "id": "E41",
+    "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Analytics_Mobile.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 390,
+    "height": 3323,
+    "source_sha256": "d7b0b7402ceb79409c3110cf23a436abfa6f27fe411866f2d7484ea8c04f103e"
+  },
+  {
+    "id": "E42",
+    "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Connect_PLC_Verified.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1440,
+    "height": 900,
+    "source_sha256": "322ea2efb9218fec3553d8a7b5be8826e46533b22421d33af21902ea097af123"
+  },
+  {
+    "id": "E43",
+    "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Control_Mobile.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 390,
+    "height": 2890,
+    "source_sha256": "ce926b47e01b83e17d2cba6b6236738e67b38056555f39651f8397bba063c102"
+  },
+  {
+    "id": "E44",
+    "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Control_Room.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1407,
+    "source_sha256": "629ee207ad3ed90a20e7b14a279e1c4eb980869bdbe1f39c3b0bc4872950cb22"
+  },
+  {
+    "id": "E45",
+    "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Filling_Closeup.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "a85039169ca067aa80c99fedd9f1ccef59842abe3f76d14a46847ab467d463e2"
+  },
+  {
+    "id": "E46",
+    "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Final_Operator_Lock_Click.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1407,
+    "source_sha256": "951feaee611cb0a3b89de3eef0499603e27af8fe3a66f9185f5a162867192e8a"
+  },
+  {
+    "id": "E47",
+    "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Final_Operator_Stop_Actual.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1407,
+    "source_sha256": "0859dde723f61ae1c3e141cb6cb8c887cfa3dab4c9624cb7fb894bfbeffca4ce"
+  },
+  {
+    "id": "E48",
+    "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Live_Analytics.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1812,
+    "source_sha256": "32dd33a282888c251e406f9a501994180b034df1ec2c7365056ea44a1d4dff00"
+  },
+  {
+    "id": "E49",
+    "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Live_Analytics_Advanced.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 2122,
+    "source_sha256": "d59556d9546f3c93d3fb4fd574640378fb5decf282fd47a097b853588599e8d6"
+  },
+  {
+    "id": "E50",
+    "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Reactor_Closeup.png",
+    "phase": "Final or earlier verified restore evidence",
+    "width": 1600,
+    "height": 1000,
+    "source_sha256": "2b55139e149490c21d058e257f51b12951b5a807a1bc6abc93da656ebffa5bd2"
+  },
+  {
+    "id": "E51",
+    "source": "Live3D/Live3D_Actual_Mobile.png",
+    "phase": "Earlier development evidence",
+    "width": 390,
+    "height": 2481,
+    "source_sha256": "ad01dd7a3537b03c4d5916745b39efc876f01d1e661dff0d4aa168d485934f55"
+  },
+  {
+    "id": "E52",
+    "source": "Live3D/Live3D_Actual_Running.png",
+    "phase": "Earlier development evidence",
+    "width": 1440,
+    "height": 1024,
+    "source_sha256": "9b35fcfc6aeea8fda96f973471add16954a3bfc66c9165c3d3eb137b2aac53ab"
+  },
+  {
+    "id": "E53",
+    "source": "Live3D/Live3D_Actual_Stopped.png",
+    "phase": "Earlier development evidence",
+    "width": 1440,
+    "height": 1024,
+    "source_sha256": "8513dbf586cf22a5e67699664d32f247c5c07190596d339da155da4e44c41f51"
+  },
+  {
+    "id": "E54",
+    "source": "Live3D/Live3D_Actual_Top.png",
+    "phase": "Earlier development evidence",
+    "width": 1440,
+    "height": 1024,
+    "source_sha256": "3d786659351b018c14d5e803ca644e7dcba55a7f1ec9eda659a1b204f31154d4"
+  },
+  {
+    "id": "E55",
+    "source": "Live3D/Live3D_Disconnected_Evidence.png",
+    "phase": "Earlier development evidence",
+    "width": 1440,
+    "height": 1024,
+    "source_sha256": "435479918c0b152ab3d5406b28a92879fbc80e58aa0efb16477ee6fee2b2bcb7"
+  },
+  {
+    "id": "E56",
+    "source": "Industrial_HMI_V2/V2_Actual_Detail.png",
+    "phase": "Earlier development evidence",
+    "width": 1440,
+    "height": 1000,
+    "source_sha256": "a3b8ef382ac07a66b9a0e6ce9b3e550ed0d8f9a835d662664e8a40bc48bec78a"
+  },
+  {
+    "id": "E57",
+    "source": "Industrial_HMI_V2/V2_Actual_Preview.png",
+    "phase": "Earlier development evidence",
+    "width": 1440,
+    "height": 1830,
+    "source_sha256": "909e3487084f58a56d1f377d805894fffc8d3a2469f74dc7daac24c06d0e0bb4"
+  },
+  {
+    "id": "E58",
+    "source": "Industrial_HMI_V3/Live_Acceptance_Final/Final_Actual_Logistics_View.png",
+    "phase": "Earlier development evidence",
+    "width": 1500,
+    "height": 2197,
+    "source_sha256": "2a80b602bab4adb74d1cd55e3ba16578b64b031cdd94e5e6090d955c21c3efe5"
+  },
+  {
+    "id": "E59",
+    "source": "Industrial_HMI_V3/Live_Acceptance_Final/Final_Actual_Operations_Batch.png",
+    "phase": "Earlier development evidence",
+    "width": 1500,
+    "height": 2554,
+    "source_sha256": "ec59ad3a3427364041457ace4575ef8655d16415c372a1518b97399d486083b2"
+  },
+  {
+    "id": "E60",
+    "source": "Industrial_HMI_V3/Live_Acceptance_Final/Final_Native_Batch_Complete_3D.png",
+    "phase": "Earlier development evidence",
+    "width": 1500,
+    "height": 1874,
+    "source_sha256": "ba2f41b872ff9dd364f449b6f36bc9e3bb510599199e5f5a948264e29c286a69"
+  },
+  {
+    "id": "E61",
+    "source": "Industrial_HMI_V3/Live_Acceptance/V3_Browser_Live.png",
+    "phase": "Earlier development evidence",
+    "width": 1500,
+    "height": 1874,
+    "source_sha256": "9095298b24b3ade1a8e047e1df6e269ffacc2c945ccf808ef65ba29dc96743f8"
+  },
+  {
+    "id": "E62",
+    "source": "Industrial_HMI_V3/Live_Acceptance/V3_Logistics_View.png",
+    "phase": "Earlier development evidence",
+    "width": 1500,
+    "height": 2197,
+    "source_sha256": "0f34b9d47fd45b5f30b8c00aa40befa22dd6101a3c50204ec20c815b3c096591"
+  },
+  {
+    "id": "E63",
+    "source": "Industrial_HMI_V3/Live_Acceptance/V3_Operations_Live.png",
+    "phase": "Earlier development evidence",
+    "width": 1500,
+    "height": 1894,
+    "source_sha256": "7420d2602a74ac7fb90b4ae62b438c9aa6d9bfc91beb3e21f1b82621c63f784d"
+  },
+  {
+    "id": "E64",
+    "source": "Industrial_HMI_V3/Live_Acceptance/V3_Optional_Schematic_Live.png",
+    "phase": "Earlier development evidence",
+    "width": 1500,
+    "height": 2197,
+    "source_sha256": "ed1e302dc1cedd3751b519c37cd4ae585626fd017bde962f69c937984dd69621"
+  },
+  {
+    "id": "E65",
+    "source": "Documentation/Native_Trace_Six_Channels.png",
+    "phase": "Earlier development evidence",
+    "width": 1700,
+    "height": 1190,
+    "source_sha256": "6370b05ec4fc5f806da094b3d90cc5fa1ee400e8f35c7f417bdacef0079d1159"
+  },
+  {
+    "id": "E66",
+    "source": "Documentation/Process_Architecture.png",
+    "phase": "Earlier development evidence",
+    "width": 2160,
+    "height": 900,
+    "source_sha256": "29469985fe0e797b9b011956d0e06fc96181854cc80a8f5da767595ea9879141"
+  },
+  {
+    "id": "E67",
+    "source": "Documentation/Runtime_Trends.png",
+    "phase": "Earlier development evidence",
+    "width": 1800,
+    "height": 1350,
+    "source_sha256": "e24fcc9324826187d5d31d8ffdc2f8e4e9fd113eca65c38fef9061a1bd35ea7f"
+  },
+  {
+    "id": "E68",
+    "source": "Documentation/Volume_Transfer.png",
+    "phase": "Earlier development evidence",
+    "width": 1980,
+    "height": 630,
+    "source_sha256": "dcc4da0175494727b84db9fc2a09c0be786984e5b91c97bdef0f49d490fda3ac"
+  }
+]

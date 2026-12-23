@@ -1,0 +1,37 @@
+test_disposable_fixture_demo (test_entrypoint.TestEntryPoint.test_disposable_fixture_demo) ... ok
+test_nonexistent_db_rejects_without_creating (test_entrypoint.TestEntryPoint.test_nonexistent_db_rejects_without_creating) ... ok
+test_view_existing_ledger_and_wrong_mode (test_entrypoint.TestEntryPoint.test_view_existing_ledger_and_wrong_mode) ... ok
+test_clear_review_and_idempotence (test_mes.TestMES.test_clear_review_and_idempotence) ... ok
+test_fault_and_abort_not_released (test_mes.TestMES.test_fault_and_abort_not_released) ... ok
+test_fictional_action_no_controls (test_mes.TestMES.test_fictional_action_no_controls) ... ok
+test_invalid_shift_interval (test_mes.TestMES.test_invalid_shift_interval) ... ok
+test_later_terminal_contradiction_status (test_mes.TestMES.test_later_terminal_contradiction_status) ... ok
+test_link_outside_schedule (test_mes.TestMES.test_link_outside_schedule) ... ok
+test_link_real_ledger_start_and_duplicate (test_mes.TestMES.test_link_real_ledger_start_and_duplicate) ... ok
+test_link_recipe_mismatch (test_mes.TestMES.test_link_recipe_mismatch) ... ok
+test_link_unknown_or_unseen_start (test_mes.TestMES.test_link_unknown_or_unseen_start) ... ok
+test_missing_observed_ticket_fault (test_mes.TestMES.test_missing_observed_ticket_fault) ... ok
+test_no_second_order_same_batch (test_mes.TestMES.test_no_second_order_same_batch) ... ok
+test_normal_qa_and_dispatch_observed (test_mes.TestMES.test_normal_qa_and_dispatch_observed) ... ok
+test_observed_tamper_detection (test_mes.TestMES.test_observed_tamper_detection) ... ok
+test_order_not_production (test_mes.TestMES.test_order_not_production) ... ok
+test_persistence (test_mes.TestMES.test_persistence) ... ok
+test_review_no_action (test_mes.TestMES.test_review_no_action) ... ok
+test_review_rejects_reasserted_fault (test_mes.TestMES.test_review_rejects_reasserted_fault) ... ok
+test_review_requires_later_observed_clear (test_mes.TestMES.test_review_requires_later_observed_clear) ... ok
+test_role_gate_and_recipe_validation (test_mes.TestMES.test_role_gate_and_recipe_validation) ... ok
+test_roster_counts_plan_not_attendance (test_mes.TestMES.test_roster_counts_plan_not_attendance) ... ok
+test_schedule_idempotence_late_retry (test_mes.TestMES.test_schedule_idempotence_late_retry) ... ok
+test_schedule_interval_and_role (test_mes.TestMES.test_schedule_interval_and_role) ... ok
+test_schedule_overlap_single_line (test_mes.TestMES.test_schedule_overlap_single_line) ... ok
+test_schedule_rejects_roster_violation (test_mes.TestMES.test_schedule_rejects_roster_violation) ... ok
+test_shift_duplicates (test_mes.TestMES.test_shift_duplicates) ... ok
+test_shift_overlap (test_mes.TestMES.test_shift_overlap) ... ok
+test_ticket_observed_fault_and_duplicate (test_mes.TestMES.test_ticket_observed_fault_and_duplicate) ... ok
+test_ticket_rejects_unrostered_or_wrong_role (test_mes.TestMES.test_ticket_rejects_unrostered_or_wrong_role) ... ok
+test_workers_synthetic (test_mes.TestMES.test_workers_synthetic) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.320s
+
+OK

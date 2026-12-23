@@ -1,0 +1,38 @@
+✔ missing evidence remains unknown (1.890064ms)
+✔ explicit synthetic report never claims live (0.954757ms)
+✔ fixture report has actual generated disposition and conserved stock (0.400673ms)
+✔ fresh bridge label qualifies without independent live proof (0.800404ms)
+✔ age above 3s stale (0.525551ms)
+✔ sample quality invalid fails fresh observation (0.779563ms)
+✔ future timestamp rejected (0.390918ms)
+✔ wrong runtime rejected (0.313011ms)
+✔ wrong batch rejected (1.679282ms)
+✔ source mismatch rejected (0.574595ms)
+✔ missing tag rejected and does not default to zero (0.629156ms)
+✔ invalid numeric or boolean values rejected (0.757489ms)
+✔ report without digest rejected (0.421915ms)
+✔ stock mismatch identified (0.414513ms)
+✔ diagnosis must match observed heartbeat and timestamp (0.224678ms)
+✔ selected historical batch may have no current capture (0.264848ms)
+✔ trend filters duplicate and cross-run sample (0.202455ms)
+✔ trend separates non-GOOD sample and >3s gap (0.291909ms)
+✔ trend bounded to 360 genuine captures (1.384974ms)
+✔ API maps selected ledger and sample with matching connection identity (0.480153ms)
+✔ API connection stale cannot upgrade fresh timestamp to GOOD (2.117149ms)
+✔ API connection runtime mismatch cannot claim current quality (0.1926ms)
+✔ API history selection does not mix current data from other batch (0.156976ms)
+✔ API may report idle without any batch record (0.148444ms)
+✔ unbound workforce context ignored (0.155073ms)
+✔ MES context binds explicitly to same runtime and batch (0.151748ms)
+✔ only local assets and GET endpoint in entrypoint (0.530748ms)
+✔ mount actual read-only renderer shows unknown then fixture panels, charts and rows (5.960819ms)
+✔ DOM hostile ledger strings only appear as text, not created elements (2.727744ms)
+✔ DOM idle observation without record renders state, no forged batch disposition (0.316496ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 207.345764

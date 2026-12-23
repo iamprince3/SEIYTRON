@@ -1,0 +1,4 @@
+recipe,input_L,filled_units,energy_kWh,mass_error_L,first_observed_mixing_temp_C
+1,20.0,40,0.287211716,0.0,29.5788364
+2,40.0,80,0.700825,0.0,31.7053661
+3,60.0,120,1.24248815,0.0,33.5478859

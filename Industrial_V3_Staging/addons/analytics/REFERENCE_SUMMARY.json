@@ -1,0 +1,1648 @@
+{
+  "source": "HISTORICAL_NATIVE_IDE_TRACE",
+  "source_sha256": "757876efec3965af0b6738454c9f08556a884fdad2809ca92ac270345e90ca75",
+  "qualification": "One earlier accelerated native IDE observation per recipe; sampled ranges and phase-relative trajectories are descriptive, not a process specification, tolerance, statistical golden batch, pharmaceutical quality measurement or model confidence interval.",
+  "total_samples": 209,
+  "clock": "observed wall seconds (accelerated simulator; not compared to live wall duration)",
+  "recipes": {
+    "1": {
+      "samples": 37,
+      "terminal": {
+        "wall_seconds": 56.913,
+        "recipe": 1,
+        "state": 110,
+        "reactor_L": 0.0,
+        "holding_L": 0.0,
+        "temp_C": 22.0,
+        "filled_units": 40,
+        "input_L": 20.0,
+        "mass_error_L": 0.0,
+        "energy_kWh": 0.287211716
+      },
+      "phase_missing": [
+        "CHARGE_A"
+      ],
+      "phases": {
+        "10": {
+          "state": "PRECHECK",
+          "sample_count": 1,
+          "first_observed": 42.048,
+          "last_observed": 42.048,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            }
+          }
+        },
+        "30": {
+          "state": "CHARGE_B",
+          "sample_count": 1,
+          "first_observed": 42.483,
+          "last_observed": 42.483,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 6.94444461e-05,
+              "observed_max": 6.94444461e-05,
+              "first": 6.94444461e-05,
+              "last": 6.94444461e-05
+            }
+          }
+        },
+        "40": {
+          "state": "HEATING",
+          "sample_count": 6,
+          "first_observed": 42.888,
+          "last_observed": 44.962,
+          "observed_span": 2.074000000000005,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 24.34716,
+              "observed_max": 29.28551,
+              "first": 24.34716,
+              "last": 29.28551
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.0554678552,
+              "observed_max": 0.179616943,
+              "first": 0.0554678552,
+              "last": 0.179616943
+            }
+          }
+        },
+        "50": {
+          "state": "MIXING",
+          "sample_count": 2,
+          "first_observed": 45.365,
+          "last_observed": 45.78,
+          "observed_span": 0.41499999999999915,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 29.5788364,
+              "observed_max": 29.7818737,
+              "first": 29.5788364,
+              "last": 29.7818737
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.1887243,
+              "observed_max": 0.195786238,
+              "first": 0.1887243,
+              "last": 0.195786238
+            }
+          }
+        },
+        "60": {
+          "state": "HOLDING",
+          "sample_count": 1,
+          "first_observed": 46.194,
+          "last_observed": 46.194,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 29.94929,
+              "observed_max": 29.94929,
+              "first": 29.94929,
+              "last": 29.94929
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.202656358,
+              "observed_max": 0.202656358,
+              "first": 0.202656358,
+              "last": 0.202656358
+            }
+          }
+        },
+        "70": {
+          "state": "COOLING",
+          "sample_count": 1,
+          "first_observed": 46.612,
+          "last_observed": 46.612,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 26.5425625,
+              "observed_max": 26.5425625,
+              "first": 26.5425625,
+              "last": 26.5425625
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.229397088,
+              "observed_max": 0.229397088,
+              "first": 0.229397088,
+              "last": 0.229397088
+            }
+          }
+        },
+        "80": {
+          "state": "TRANSFER",
+          "sample_count": 1,
+          "first_observed": 47.016,
+          "last_observed": 47.016,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 10.0,
+              "observed_max": 10.0,
+              "first": 10.0,
+              "last": 10.0
+            },
+            "holding_L": {
+              "observed_min": 10.0,
+              "observed_max": 10.0,
+              "first": 10.0,
+              "last": 10.0
+            },
+            "temp_C": {
+              "observed_min": 24.8358822,
+              "observed_max": 24.8358822,
+              "first": 24.8358822,
+              "last": 24.8358822
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.244434118,
+              "observed_max": 0.244434118,
+              "first": 0.244434118,
+              "last": 0.244434118
+            }
+          }
+        },
+        "90": {
+          "state": "FILLING",
+          "sample_count": 20,
+          "first_observed": 47.433,
+          "last_observed": 55.247,
+          "observed_span": 7.814,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 19.5,
+              "first": 19.5,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 1,
+              "observed_max": 40,
+              "first": 1,
+              "last": 40
+            },
+            "input_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.246934116,
+              "observed_max": 0.279434085,
+              "first": 0.246934116,
+              "last": 0.279434085
+            }
+          }
+        },
+        "100": {
+          "state": "CLEANING",
+          "sample_count": 3,
+          "first_observed": 55.652,
+          "last_observed": 56.503,
+          "observed_span": 0.8509999999999991,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 40,
+              "observed_max": 40,
+              "first": 40,
+              "last": 40
+            },
+            "input_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.281656265,
+              "observed_max": 0.286100626,
+              "first": 0.281656265,
+              "last": 0.286100626
+            }
+          }
+        },
+        "110": {
+          "state": "COMPLETE",
+          "sample_count": 1,
+          "first_observed": 56.913,
+          "last_observed": 56.913,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 40,
+              "observed_max": 40,
+              "first": 40,
+              "last": 40
+            },
+            "input_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.287211716,
+              "observed_max": 0.287211716,
+              "first": 0.287211716,
+              "last": 0.287211716
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "samples": 69,
+      "terminal": {
+        "wall_seconds": 86.452,
+        "recipe": 2,
+        "state": 110,
+        "reactor_L": 0.0,
+        "holding_L": 0.0,
+        "temp_C": 22.0,
+        "filled_units": 80,
+        "input_L": 40.0,
+        "mass_error_L": 0.0,
+        "energy_kWh": 0.700825
+      },
+      "phase_missing": [],
+      "phases": {
+        "10": {
+          "state": "PRECHECK",
+          "sample_count": 1,
+          "first_observed": 58.349,
+          "last_observed": 58.349,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            }
+          }
+        },
+        "20": {
+          "state": "CHARGE_A",
+          "sample_count": 1,
+          "first_observed": 58.765,
+          "last_observed": 58.765,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 20.0,
+              "observed_max": 20.0,
+              "first": 20.0,
+              "last": 20.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 6.94444461e-05,
+              "observed_max": 6.94444461e-05,
+              "first": 6.94444461e-05,
+              "last": 6.94444461e-05
+            }
+          }
+        },
+        "30": {
+          "state": "CHARGE_B",
+          "sample_count": 1,
+          "first_observed": 59.179,
+          "last_observed": 59.179,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 36.0,
+              "observed_max": 36.0,
+              "first": 36.0,
+              "last": 36.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 36.0,
+              "observed_max": 36.0,
+              "first": 36.0,
+              "last": 36.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.000124999991,
+              "observed_max": 0.000124999991,
+              "first": 0.000124999991,
+              "last": 0.000124999991
+            }
+          }
+        },
+        "40": {
+          "state": "HEATING",
+          "sample_count": 14,
+          "first_observed": 59.596,
+          "last_observed": 64.954,
+          "observed_span": 5.357999999999997,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.8961639,
+              "observed_max": 31.53384,
+              "first": 22.8961639,
+              "last": 31.53384
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.04236574,
+              "observed_max": 0.4741213,
+              "first": 0.04236574,
+              "last": 0.4741213
+            }
+          }
+        },
+        "50": {
+          "state": "MIXING",
+          "sample_count": 1,
+          "first_observed": 65.368,
+          "last_observed": 65.368,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 31.7053661,
+              "observed_max": 31.7053661,
+              "first": 31.7053661,
+              "last": 31.7053661
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.485026449,
+              "observed_max": 0.485026449,
+              "first": 0.485026449,
+              "last": 0.485026449
+            }
+          }
+        },
+        "60": {
+          "state": "HOLDING",
+          "sample_count": 2,
+          "first_observed": 65.784,
+          "last_observed": 66.197,
+          "observed_span": 0.4129999999999967,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 31.8488,
+              "observed_max": 31.9683228,
+              "first": 31.8488,
+              "last": 31.9683228
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.4946591,
+              "observed_max": 0.5032079,
+              "first": 0.4946591,
+              "last": 0.5032079
+            }
+          }
+        },
+        "70": {
+          "state": "COOLING",
+          "sample_count": 4,
+          "first_observed": 66.614,
+          "last_observed": 67.855,
+          "observed_span": 1.2409999999999997,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 25.1793747,
+              "observed_max": 30.2799911,
+              "first": 30.2799911,
+              "last": 25.1793747
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.5321396,
+              "observed_max": 0.6129728,
+              "first": 0.5321396,
+              "last": 0.6129728
+            }
+          }
+        },
+        "80": {
+          "state": "TRANSFER",
+          "sample_count": 2,
+          "first_observed": 68.267,
+          "last_observed": 68.675,
+          "observed_span": 0.40800000000000125,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 5.0,
+              "observed_max": 25.0,
+              "first": 25.0,
+              "last": 5.0
+            },
+            "holding_L": {
+              "observed_min": 15.0,
+              "observed_max": 35.0,
+              "first": 15.0,
+              "last": 35.0
+            },
+            "temp_C": {
+              "observed_min": 24.7167435,
+              "observed_max": 24.7469864,
+              "first": 24.7469864,
+              "last": 24.7167435
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.6222089,
+              "observed_max": 0.6255422,
+              "first": 0.6222089,
+              "last": 0.6255422
+            }
+          }
+        },
+        "90": {
+          "state": "FILLING",
+          "sample_count": 39,
+          "first_observed": 69.085,
+          "last_observed": 84.792,
+          "observed_span": 15.707000000000008,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 0.5,
+              "observed_max": 39.5,
+              "first": 39.5,
+              "last": 0.5
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 1,
+              "observed_max": 79,
+              "first": 1,
+              "last": 79
+            },
+            "input_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.627625644,
+              "observed_max": 0.692630231,
+              "first": 0.627625644,
+              "last": 0.692630231
+            }
+          }
+        },
+        "100": {
+          "state": "CLEANING",
+          "sample_count": 3,
+          "first_observed": 85.208,
+          "last_observed": 86.037,
+          "observed_span": 0.8290000000000077,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 80,
+              "observed_max": 80,
+              "first": 80,
+              "last": 80
+            },
+            "input_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.694713652,
+              "observed_max": 0.699158251,
+              "first": 0.694713652,
+              "last": 0.699158251
+            }
+          }
+        },
+        "110": {
+          "state": "COMPLETE",
+          "sample_count": 1,
+          "first_observed": 86.452,
+          "last_observed": 86.452,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 80,
+              "observed_max": 80,
+              "first": 80,
+              "last": 80
+            },
+            "input_L": {
+              "observed_min": 40.0,
+              "observed_max": 40.0,
+              "first": 40.0,
+              "last": 40.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.700825,
+              "observed_max": 0.700825,
+              "first": 0.700825,
+              "last": 0.700825
+            }
+          }
+        }
+      }
+    },
+    "3": {
+      "samples": 103,
+      "terminal": {
+        "wall_seconds": 129.918,
+        "recipe": 3,
+        "state": 110,
+        "reactor_L": 0.0,
+        "holding_L": 0.0,
+        "temp_C": 22.0,
+        "filled_units": 120,
+        "input_L": 60.0,
+        "mass_error_L": 0.0,
+        "energy_kWh": 1.24248815
+      },
+      "phase_missing": [
+        "PRECHECK"
+      ],
+      "phases": {
+        "20": {
+          "state": "CHARGE_A",
+          "sample_count": 3,
+          "first_observed": 87.878,
+          "last_observed": 88.704,
+          "observed_span": 0.8259999999999934,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 4.0,
+              "observed_max": 36.0,
+              "first": 4.0,
+              "last": 36.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 4.0,
+              "observed_max": 36.0,
+              "first": 4.0,
+              "last": 36.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 1.3888889e-05,
+              "observed_max": 0.000124999991,
+              "first": 1.3888889e-05,
+              "last": 0.000124999991
+            }
+          }
+        },
+        "30": {
+          "state": "CHARGE_B",
+          "sample_count": 1,
+          "first_observed": 89.122,
+          "last_observed": 89.122,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 52.0,
+              "observed_max": 52.0,
+              "first": 52.0,
+              "last": 52.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 52.0,
+              "observed_max": 52.0,
+              "first": 52.0,
+              "last": 52.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.000180555537,
+              "observed_max": 0.000180555537,
+              "first": 0.000180555537,
+              "last": 0.000180555537
+            }
+          }
+        },
+        "40": {
+          "state": "HEATING",
+          "sample_count": 22,
+          "first_observed": 89.534,
+          "last_observed": 98.169,
+          "observed_span": 8.634999999999991,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.39858,
+              "observed_max": 33.507946,
+              "first": 22.39858,
+              "last": 33.507946
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.028291665,
+              "observed_max": 0.8598819,
+              "first": 0.028291665,
+              "last": 0.8598819
+            }
+          }
+        },
+        "50": {
+          "state": "MIXING",
+          "sample_count": 1,
+          "first_observed": 98.585,
+          "last_observed": 98.585,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 33.6610146,
+              "observed_max": 33.6610146,
+              "first": 33.6610146,
+              "last": 33.6610146
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.8740812,
+              "observed_max": 0.8740812,
+              "first": 0.8740812,
+              "last": 0.8740812
+            }
+          }
+        },
+        "60": {
+          "state": "HOLDING",
+          "sample_count": 2,
+          "first_observed": 98.994,
+          "last_observed": 99.402,
+          "observed_span": 0.40800000000000125,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 33.79721,
+              "observed_max": 33.9180946,
+              "first": 33.79721,
+              "last": 33.9180946
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.887134433,
+              "observed_max": 0.899147,
+              "first": 0.887134433,
+              "last": 0.899147
+            }
+          }
+        },
+        "70": {
+          "state": "COOLING",
+          "sample_count": 8,
+          "first_observed": 99.818,
+          "last_observed": 102.704,
+          "observed_span": 2.8859999999999957,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 25.457222,
+              "observed_max": 33.711853,
+              "first": 33.711853,
+              "last": 25.457222
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 0.9143186,
+              "observed_max": 1.11114335,
+              "first": 0.9143186,
+              "last": 1.11114335
+            }
+          }
+        },
+        "80": {
+          "state": "TRANSFER",
+          "sample_count": 3,
+          "first_observed": 103.114,
+          "last_observed": 103.944,
+          "observed_span": 0.8299999999999983,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 10.0,
+              "observed_max": 50.0,
+              "first": 50.0,
+              "last": 10.0
+            },
+            "holding_L": {
+              "observed_min": 10.0,
+              "observed_max": 50.0,
+              "first": 10.0,
+              "last": 50.0
+            },
+            "temp_C": {
+              "observed_min": 24.8545265,
+              "observed_max": 24.8899078,
+              "first": 24.8899078,
+              "last": 24.8545265
+            },
+            "filled_units": {
+              "observed_min": 0,
+              "observed_max": 0,
+              "first": 0,
+              "last": 0
+            },
+            "input_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 1.12638426,
+              "observed_max": 1.1330514,
+              "first": 1.12638426,
+              "last": 1.1330514
+            }
+          }
+        },
+        "90": {
+          "state": "FILLING",
+          "sample_count": 58,
+          "first_observed": 104.359,
+          "last_observed": 127.865,
+          "observed_span": 23.506,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 1.0,
+              "observed_max": 59.5,
+              "first": 59.5,
+              "last": 1.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 1,
+              "observed_max": 118,
+              "first": 1,
+              "last": 118
+            },
+            "input_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 1.13596809,
+              "observed_max": 1.233461,
+              "first": 1.13596809,
+              "last": 1.233461
+            }
+          }
+        },
+        "100": {
+          "state": "CLEANING",
+          "sample_count": 4,
+          "first_observed": 128.273,
+          "last_observed": 129.508,
+          "observed_span": 1.2350000000000136,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 120,
+              "observed_max": 120,
+              "first": 120,
+              "last": 120
+            },
+            "input_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 1.23526645,
+              "observed_max": 1.24193263,
+              "first": 1.23526645,
+              "last": 1.24193263
+            }
+          }
+        },
+        "110": {
+          "state": "COMPLETE",
+          "sample_count": 1,
+          "first_observed": 129.918,
+          "last_observed": 129.918,
+          "observed_span": 0.0,
+          "ranges": {
+            "reactor_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "holding_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "temp_C": {
+              "observed_min": 22.0,
+              "observed_max": 22.0,
+              "first": 22.0,
+              "last": 22.0
+            },
+            "filled_units": {
+              "observed_min": 120,
+              "observed_max": 120,
+              "first": 120,
+              "last": 120
+            },
+            "input_L": {
+              "observed_min": 60.0,
+              "observed_max": 60.0,
+              "first": 60.0,
+              "last": 60.0
+            },
+            "mass_error_L": {
+              "observed_min": 0.0,
+              "observed_max": 0.0,
+              "first": 0.0,
+              "last": 0.0
+            },
+            "energy_kWh": {
+              "observed_min": 1.24248815,
+              "observed_max": 1.24248815,
+              "first": 1.24248815,
+              "last": 1.24248815
+            }
+          }
+        }
+      }
+    }
+  }
+}

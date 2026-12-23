@@ -1,0 +1,27 @@
+✔ only native live coherent data accepted (3.1908ms)
+✔ stale and future timestamp fail closed (0.3805ms)
+✔ heartbeat mismatch fails closed (0.2797ms)
+✔ idle to actual active starts only (1.7888ms)
+✔ command ack alone cannot produce cue (0.7952ms)
+✔ pause resume is not new start (0.424ms)
+✔ actual abort after pause stops (0.3304ms)
+✔ normal completion not stop sound (0.2551ms)
+✔ one alarm for rising bit, repeat suppressed (0.3403ms)
+✔ acknowledgement and clear silence (2.6923ms)
+✔ state990 without mask still triggers once (0.5918ms)
+✔ heartbeat replay suppressed (0.5613ms)
+✔ new runtime baseline does not produce false sound (0.3081ms)
+✔ stale then recovered does not invent transition (2.4286ms)
+✔ mismatched fault bits fails silent (0.5186ms)
+✔ strict native target range (0.4543ms)
+✔ run codes only (0.2602ms)
+✔ sound disabled by default and no AudioContext creation (0.8304ms)
+✔ explicit activation and bounded oscillator pattern (1.7768ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 331.1938

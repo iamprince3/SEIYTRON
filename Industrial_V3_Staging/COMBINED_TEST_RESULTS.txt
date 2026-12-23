@@ -1,0 +1,316 @@
+{
+  "groups": [
+    {
+      "group": "Core + gateway + report + cross-module + integration scripts",
+      "status": "PASS",
+      "executed": 81,
+      "passed": 81,
+      "seconds": 7.604,
+      "exit_code": 0
+    },
+    {
+      "group": "MES planning and maintenance",
+      "status": "PASS",
+      "executed": 32,
+      "passed": 32,
+      "seconds": 7.565,
+      "exit_code": 0
+    },
+    {
+      "group": "Analytics and model readiness",
+      "status": "PASS",
+      "executed": 48,
+      "passed": 48,
+      "seconds": 0.756,
+      "exit_code": 0
+    },
+    {
+      "group": "Read-only operations UI",
+      "status": "PASS",
+      "executed": 30,
+      "passed": 30,
+      "seconds": 0.436,
+      "exit_code": 0
+    },
+    {
+      "group": "Three.js optional visual layer",
+      "status": "PASS",
+      "executed": 31,
+      "passed": 31,
+      "seconds": 0.363,
+      "exit_code": 0
+    }
+  ],
+  "executed": 222,
+  "passed": 222,
+  "wall_seconds": 16.738,
+  "qualification": "Offline tests, synthetic fixture plus earlier historical trace; no live Windows PLC/webGL tests."
+}
+
+### Core + gateway + report + cross-module + integration scripts
+test_end_to_end_fixture_cli (test_cli.CLITest.test_end_to_end_fixture_cli) ... ok
+test_complete_operational_fixture_cross_modules (test_cross_modules.TestCrossModules.test_complete_operational_fixture_cross_modules) ... ok
+test_fingerprint_corruption_rejected (test_cross_modules.TestCrossModules.test_fingerprint_corruption_rejected) ... ok
+test_atomic_and_quality (test_gateway.GatewayTest.test_atomic_and_quality) ... ok
+test_empty_and_missing (test_gateway.GatewayTest.test_empty_and_missing) ... ok
+test_http_read_only (test_gateway.GatewayTest.test_http_read_only) ... ok
+test_invalid_batch (test_gateway.GatewayTest.test_invalid_batch) ... ok
+test_latched_guard (test_gateway.GatewayTest.test_latched_guard) ... ok
+test_latched_mixed_sequence (test_gateway.GatewayTest.test_latched_mixed_sequence) ... ok
+test_missing_tag_fails (test_gateway.GatewayTest.test_missing_tag_fails) ... ok
+test_mixed_scan_fails (test_gateway.GatewayTest.test_mixed_scan_fails) ... ok
+test_native_template_mapping_static (test_gateway.GatewayTest.test_native_template_mapping_static) ... ok
+test_parse_strict (test_gateway.GatewayTest.test_parse_strict) ... ok
+test_publisher_unchanged_does_not_refresh (test_gateway.GatewayTest.test_publisher_unchanged_does_not_refresh) ... ok
+test_read_span_bound (test_gateway.GatewayTest.test_read_span_bound) ... ok
+test_readonly_and_stale (test_gateway.GatewayTest.test_readonly_and_stale) ... ok
+test_typed_same_scan (test_gateway.GatewayTest.test_typed_same_scan) ... ok
+test_cache_timestamp_refreshed (test_live_acceptance.AcceptanceTests.test_cache_timestamp_refreshed) ... ok
+test_different_run_across_phase_pairs_fails (test_live_acceptance.AcceptanceTests.test_different_run_across_phase_pairs_fails) ... ok
+test_duplicate_terminal (test_live_acceptance.AcceptanceTests.test_duplicate_terminal) ... ok
+test_missing_phases (test_live_acceptance.AcceptanceTests.test_missing_phases) ... ok
+test_native_start_and_browser_stop_are_required (test_live_acceptance.AcceptanceTests.test_native_start_and_browser_stop_are_required) ... ok
+test_no_idle_advance (test_live_acceptance.AcceptanceTests.test_no_idle_advance) ... ok
+test_no_recovery (test_live_acceptance.AcceptanceTests.test_no_recovery) ... ok
+test_runtime_switch (test_live_acceptance.AcceptanceTests.test_runtime_switch) ... ok
+test_spurious_terminal_during_stale (test_live_acceptance.AcceptanceTests.test_spurious_terminal_during_stale) ... ok
+test_unlabelled_fixture_rejected_by_live_check (test_live_acceptance.AcceptanceTests.test_unlabelled_fixture_rejected_by_live_check) ... ok
+test_valid_fixture_contract (test_live_acceptance.AcceptanceTests.test_valid_fixture_contract) ... ok
+test_actual_loopback_fixture_service (test_observer.ObserverTests.test_actual_loopback_fixture_service) ... ok
+test_ingest_and_duplicate (test_observer.ObserverTests.test_ingest_and_duplicate) ... ok
+test_live_mode_requires_id (test_observer.ObserverTests.test_live_mode_requires_id) ... ok
+test_malformed_and_active_gap (test_observer.ObserverTests.test_malformed_and_active_gap) ... ok
+test_wrong_runtime_and_expiry (test_observer.ObserverTests.test_wrong_runtime_and_expiry) ... ok
+test_bad_schema (test_operations.TestHistorical.test_bad_schema) ... ok
+test_real_reference (test_operations.TestHistorical.test_real_reference) ... ok
+test_abort (test_operations.TestLedger.test_abort) ... ok
+test_conflicting_duplicate (test_operations.TestLedger.test_conflicting_duplicate) ... ok
+test_contradiction_after_release (test_operations.TestLedger.test_contradiction_after_release) ... ok
+test_count_mismatch (test_operations.TestLedger.test_count_mismatch) ... ok
+test_diagnostic_freshness (test_operations.TestLedger.test_diagnostic_freshness) ... ok
+test_duplicate_release (test_operations.TestLedger.test_duplicate_release) ... ok
+test_duplicate_shipment (test_operations.TestLedger.test_duplicate_shipment) ... ok
+test_duplicate_snapshot (test_operations.TestLedger.test_duplicate_snapshot) ... ok
+test_expired_good (test_operations.TestLedger.test_expired_good) ... ok
+test_explicit_transport_gap (test_operations.TestLedger.test_explicit_transport_gap) ... ok
+test_fault (test_operations.TestLedger.test_fault) ... ok
+test_future (test_operations.TestLedger.test_future) ... ok
+test_gapped_source (test_operations.TestLedger.test_gapped_source) ... ok
+test_malformed_value (test_operations.TestLedger.test_malformed_value) ... ok
+test_mass_error (test_operations.TestLedger.test_mass_error) ... ok
+test_missing_start (test_operations.TestLedger.test_missing_start) ... ok
+test_mode_separation (test_operations.TestLedger.test_mode_separation) ... ok
+test_new_runtime_identity (test_operations.TestLedger.test_new_runtime_identity) ... ok
+test_no_automatic_release (test_operations.TestLedger.test_no_automatic_release) ... ok
+test_no_real_dealer (test_operations.TestLedger.test_no_real_dealer) ... ok
+test_no_real_reviewer (test_operations.TestLedger.test_no_real_reviewer) ... ok
+test_normal_20 (test_operations.TestLedger.test_normal_20) ... ok
+test_normal_40 (test_operations.TestLedger.test_normal_40) ... ok
+test_normal_60 (test_operations.TestLedger.test_normal_60) ... ok
+test_out_of_order (test_operations.TestLedger.test_out_of_order) ... ok
+test_overship_atomicity (test_operations.TestLedger.test_overship_atomicity) ... ok
+test_persistence (test_operations.TestLedger.test_persistence) ... ok
+test_report_integrity (test_operations.TestLedger.test_report_integrity) ... ok
+test_runtime_counter_reset (test_operations.TestLedger.test_runtime_counter_reset) ... ok
+test_split_dispatch_and_trace (test_operations.TestLedger.test_split_dispatch_and_trace) ... ok
+test_stale_flag (test_operations.TestLedger.test_stale_flag) ... ok
+test_tag_mapping (test_operations.TestLedger.test_tag_mapping) ... ok
+test_terminal_immutable (test_operations.TestLedger.test_terminal_immutable) ... ok
+test_terminal_unlocked (test_operations.TestLedger.test_terminal_unlocked) ... ok
+test_unobserved_terminal_reset (test_operations.TestLedger.test_unobserved_terminal_reset) ... ok
+test_archive_hash (test_preflight.PreflightTests.test_archive_hash) ... ok
+test_checkpoint (test_preflight.PreflightTests.test_checkpoint) ... ok
+test_checkpoint_scope (test_preflight.PreflightTests.test_checkpoint_scope) ... ok
+test_duplicate_and_extra (test_preflight.PreflightTests.test_duplicate_and_extra) ... ok
+test_invalid_unsafe_names (test_preflight.PreflightTests.test_invalid_unsafe_names) ... ok
+test_member_hash (test_preflight.PreflightTests.test_member_hash) ... ok
+test_missing_native (test_preflight.PreflightTests.test_missing_native) ... ok
+test_no_overwrite (test_preflight.PreflightTests.test_no_overwrite) ... ok
+test_verified_stage (test_preflight.PreflightTests.test_verified_stage) ... ok
+test_incomplete (test_reporting.PDFTest.test_incomplete) ... ok
+test_pdf_and_integrity (test_reporting.PDFTest.test_pdf_and_integrity) ... ok
+
+----------------------------------------------------------------------
+Ran 81 tests in 6.943s
+
+OK
+
+
+### MES planning and maintenance
+test_disposable_fixture_demo (test_entrypoint.TestEntryPoint.test_disposable_fixture_demo) ... ok
+test_nonexistent_db_rejects_without_creating (test_entrypoint.TestEntryPoint.test_nonexistent_db_rejects_without_creating) ... ok
+test_view_existing_ledger_and_wrong_mode (test_entrypoint.TestEntryPoint.test_view_existing_ledger_and_wrong_mode) ... ok
+test_clear_review_and_idempotence (test_mes.TestMES.test_clear_review_and_idempotence) ... ok
+test_fault_and_abort_not_released (test_mes.TestMES.test_fault_and_abort_not_released) ... ok
+test_fictional_action_no_controls (test_mes.TestMES.test_fictional_action_no_controls) ... ok
+test_invalid_shift_interval (test_mes.TestMES.test_invalid_shift_interval) ... ok
+test_later_terminal_contradiction_status (test_mes.TestMES.test_later_terminal_contradiction_status) ... ok
+test_link_outside_schedule (test_mes.TestMES.test_link_outside_schedule) ... ok
+test_link_real_ledger_start_and_duplicate (test_mes.TestMES.test_link_real_ledger_start_and_duplicate) ... ok
+test_link_recipe_mismatch (test_mes.TestMES.test_link_recipe_mismatch) ... ok
+test_link_unknown_or_unseen_start (test_mes.TestMES.test_link_unknown_or_unseen_start) ... ok
+test_missing_observed_ticket_fault (test_mes.TestMES.test_missing_observed_ticket_fault) ... ok
+test_no_second_order_same_batch (test_mes.TestMES.test_no_second_order_same_batch) ... ok
+test_normal_qa_and_dispatch_observed (test_mes.TestMES.test_normal_qa_and_dispatch_observed) ... ok
+test_observed_tamper_detection (test_mes.TestMES.test_observed_tamper_detection) ... ok
+test_order_not_production (test_mes.TestMES.test_order_not_production) ... ok
+test_persistence (test_mes.TestMES.test_persistence) ... ok
+test_review_no_action (test_mes.TestMES.test_review_no_action) ... ok
+test_review_rejects_reasserted_fault (test_mes.TestMES.test_review_rejects_reasserted_fault) ... ok
+test_review_requires_later_observed_clear (test_mes.TestMES.test_review_requires_later_observed_clear) ... ok
+test_role_gate_and_recipe_validation (test_mes.TestMES.test_role_gate_and_recipe_validation) ... ok
+test_roster_counts_plan_not_attendance (test_mes.TestMES.test_roster_counts_plan_not_attendance) ... ok
+test_schedule_idempotence_late_retry (test_mes.TestMES.test_schedule_idempotence_late_retry) ... ok
+test_schedule_interval_and_role (test_mes.TestMES.test_schedule_interval_and_role) ... ok
+test_schedule_overlap_single_line (test_mes.TestMES.test_schedule_overlap_single_line) ... ok
+test_schedule_rejects_roster_violation (test_mes.TestMES.test_schedule_rejects_roster_violation) ... ok
+test_shift_duplicates (test_mes.TestMES.test_shift_duplicates) ... ok
+test_shift_overlap (test_mes.TestMES.test_shift_overlap) ... ok
+test_ticket_observed_fault_and_duplicate (test_mes.TestMES.test_ticket_observed_fault_and_duplicate) ... ok
+test_ticket_rejects_unrostered_or_wrong_role (test_mes.TestMES.test_ticket_rejects_unrostered_or_wrong_role) ... ok
+test_workers_synthetic (test_mes.TestMES.test_workers_synthetic) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 7.235s
+
+OK
+
+
+### Analytics and model readiness
+test_above_range_not_fault (test_analytics.CurrentTests.test_above_range_not_fault) ... ok
+test_bad_boolean (test_analytics.CurrentTests.test_bad_boolean) ... ok
+test_bad_missing_key (test_analytics.CurrentTests.test_bad_missing_key) ... ok
+test_bad_nan (test_analytics.CurrentTests.test_bad_nan) ... ok
+test_below_range (test_analytics.CurrentTests.test_below_range) ... ok
+test_future_dated (test_analytics.CurrentTests.test_future_dated) ... ok
+test_missing_phase (test_analytics.CurrentTests.test_missing_phase) ... ok
+test_no_fault_bits_not_safety_claim (test_analytics.CurrentTests.test_no_fault_bits_not_safety_claim) ... ok
+test_no_recipe (test_analytics.CurrentTests.test_no_recipe) ... ok
+test_observed_masks (test_analytics.CurrentTests.test_observed_masks) ... ok
+test_stale_age (test_analytics.CurrentTests.test_stale_age) ... ok
+test_stale_fault_no_current_cause (test_analytics.CurrentTests.test_stale_fault_no_current_cause) ... ok
+test_stale_flag (test_analytics.CurrentTests.test_stale_flag) ... ok
+test_within_range (test_analytics.CurrentTests.test_within_range) ... ok
+test_wrong_source (test_analytics.CurrentTests.test_wrong_source) ... ok
+test_cli (test_analytics.LedgerTests.test_cli) ... ok
+test_missing_db_no_creation (test_analytics.LedgerTests.test_missing_db_no_creation) ... ok
+test_readonly_and_fingerprint (test_analytics.LedgerTests.test_readonly_and_fingerprint) ... ok
+test_abort_no_metrics (test_analytics.RecordedTests.test_abort_no_metrics) ... ok
+test_bad_quantities_no_derived_metrics (test_analytics.RecordedTests.test_bad_quantities_no_derived_metrics) ... ok
+test_complete_computations (test_analytics.RecordedTests.test_complete_computations) ... ok
+test_conflicting_terminal (test_analytics.RecordedTests.test_conflicting_terminal) ... ok
+test_empty (test_analytics.RecordedTests.test_empty) ... ok
+test_event_gap_blocks_metrics (test_analytics.RecordedTests.test_event_gap_blocks_metrics) ... ok
+test_event_mask_unknown (test_analytics.RecordedTests.test_event_mask_unknown) ... ok
+test_gap_no_metrics (test_analytics.RecordedTests.test_gap_no_metrics) ... ok
+test_missing_phase_coverage (test_analytics.RecordedTests.test_missing_phase_coverage) ... ok
+test_missing_verified_start (test_analytics.RecordedTests.test_missing_verified_start) ... ok
+test_mixed_event_identity (test_analytics.RecordedTests.test_mixed_event_identity) ... ok
+test_mixed_identity (test_analytics.RecordedTests.test_mixed_identity) ... ok
+test_out_of_order (test_analytics.RecordedTests.test_out_of_order) ... ok
+test_phase_alignment_descriptive (test_analytics.RecordedTests.test_phase_alignment_descriptive) ... ok
+test_sample_rejected_unknown_state (test_analytics.RecordedTests.test_sample_rejected_unknown_state) ... ok
+test_skipped_boundary_unknown (test_analytics.RecordedTests.test_skipped_boundary_unknown) ... ok
+test_stale_no_metrics (test_analytics.RecordedTests.test_stale_no_metrics) ... ok
+test_zero_denominator (test_analytics.RecordedTests.test_zero_denominator) ... ok
+test_bad_numeric (test_analytics.ReferenceTests.test_bad_numeric) ... ok
+test_bad_schema (test_analytics.ReferenceTests.test_bad_schema) ... ok
+test_missing_historical_phases_not_imputed (test_analytics.ReferenceTests.test_missing_historical_phases_not_imputed) ... ok
+test_missing_terminal (test_analytics.ReferenceTests.test_missing_terminal) ... ok
+test_repeated_recipe (test_analytics.ReferenceTests.test_repeated_recipe) ... ok
+test_singleton_has_no_trajectory (test_analytics.ReferenceTests.test_singleton_has_no_trajectory) ... ok
+test_trace_actual_counts (test_analytics.ReferenceTests.test_trace_actual_counts) ... ok
+test_duplicate_and_unverified_label (test_model_readiness.ReadinessTest.test_duplicate_and_unverified_label) ... ok
+test_empty_and_three_reference_batches_abstain (test_model_readiness.ReadinessTest.test_empty_and_three_reference_batches_abstain) ... ok
+test_no_cross_source (test_model_readiness.ReadinessTest.test_no_cross_source) ... ok
+test_one_runtime_abstain (test_model_readiness.ReadinessTest.test_one_runtime_abstain) ... ok
+test_whole_runtime_disjoint (test_model_readiness.ReadinessTest.test_whole_runtime_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 0.460s
+
+OK
+
+
+### Read-only operations UI
+✔ missing evidence remains unknown (3.9957ms)
+✔ explicit synthetic report never claims live (1.515ms)
+✔ fixture report has actual generated disposition and conserved stock (0.5107ms)
+✔ fresh bridge label qualifies without independent live proof (1.7465ms)
+✔ age above 3s stale (1.6658ms)
+✔ sample quality invalid fails fresh observation (0.7014ms)
+✔ future timestamp rejected (0.7379ms)
+✔ wrong runtime rejected (0.6609ms)
+✔ wrong batch rejected (0.6101ms)
+✔ source mismatch rejected (0.7478ms)
+✔ missing tag rejected and does not default to zero (0.6332ms)
+✔ invalid numeric or boolean values rejected (0.8449ms)
+✔ report without digest rejected (0.4517ms)
+✔ stock mismatch identified (0.5286ms)
+✔ diagnosis must match observed heartbeat and timestamp (0.5033ms)
+✔ selected historical batch may have no current capture (0.423ms)
+✔ trend filters duplicate and cross-run sample (0.4753ms)
+✔ trend separates non-GOOD sample and >3s gap (0.6115ms)
+✔ trend bounded to 360 genuine captures (1.7972ms)
+✔ API maps selected ledger and sample with matching connection identity (0.6631ms)
+✔ API connection stale cannot upgrade fresh timestamp to GOOD (0.3873ms)
+✔ API connection runtime mismatch cannot claim current quality (0.4934ms)
+✔ API history selection does not mix current data from other batch (0.4444ms)
+✔ API may report idle without any batch record (0.4329ms)
+✔ unbound workforce context ignored (0.4767ms)
+✔ MES context binds explicitly to same runtime and batch (0.4681ms)
+✔ only local assets and GET endpoint in entrypoint (1.2843ms)
+✔ mount actual read-only renderer shows unknown then fixture panels, charts and rows (18.168ms)
+✔ DOM hostile ledger strings only appear as text, not created elements (3.2565ms)
+✔ DOM idle observation without record renders state, no forged batch disposition (0.6984ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 267.2172
+
+
+### Three.js optional visual layer
+✔ actual Python tag_map.json matches JS source contract exactly (7.5961ms)
+✔ valid qualified tag envelope normalizes without substituting defaults (2.7325ms)
+✔ missing normalized tag, unknown extra keys, and numeric strings rejected (0.7405ms)
+✔ nonfinite values, negative amounts, booleans as numbers rejected (2.2295ms)
+✔ unknown runtime, wrong source, unknown state and missing runtime binding rejected (0.8652ms)
+✔ future, stale and non-GOOD observations rejected (0.4416ms)
+✔ recipe-relative readable level distinguished from nominal capacity (0.7179ms)
+✔ all five flow indications match native state plus permit, not arbitrary fill values (0.8808ms)
+✔ interlock/fault/recipe lock inhibit flow visualization conservatively (1.0253ms)
+✔ observed pose and markers depend solely on snapshot; pose remains finite (0.5812ms)
+✔ initial store does not invent observations, live state or warehouse (0.4932ms)
+✔ valid new snapshot changes view but does not authenticate origin (0.6892ms)
+✔ stale tick freezes last observed geometry and invalid data cannot replace it (0.8888ms)
+✔ duplicate heartbeat cannot heal invalidity or renew observation time (0.536ms)
+✔ out-of-order heartbeat, timestamp, simulation clock and batch freeze (0.7029ms)
+✔ new fresh sample after gap is labelled gap, never claims continuous proof (0.5455ms)
+✔ ledger stock does not derive from fill count; requires explicit matching training report (1.3729ms)
+✔ wrong ledger runtime/recipe/batch or source rejected (0.5428ms)
+✔ inventory must conserve, release must match terminal snapshot (0.6314ms)
+✔ missing/stale ledger receipt and invalid digest fail closed (0.3412ms)
+✔ new batch or phase clears matching ledger; stale source cannot update ledger (0.5918ms)
+✔ ledger expires even if process bridge stays fresh (0.4853ms)
+✔ module mounts a bounded optional scene group while preserving existing scene (4.5886ms)
+✔ module binds P&ID station IDs and never changes host camera without explicit call (1.4788ms)
+✔ scene geometry responds to accepted frame and freezes exactly on stale (1.3697ms)
+✔ scene disposes only layer-owned resources and removes own group (0.9849ms)
+✔ warehouse markers remain absent until matching ledger and freeze when stale (1.1422ms)
+✔ pipe indications are muted on stale and source values stay frozen (1.9083ms)
+✔ resource inventory of the add-on is reported without host renderer (0.6112ms)
+ℹ {"ownedMeshes":135,"ownedGeometries":3,"ownedMaterials":22,"ownedTextures":0,"ownedLights":0,"ownedRenderers":0,"markerCount":36,"pipeSegments":17,"maxAgeMs":3000,"notes":"Actual GPU performance requires Windows V2 runtime profiling"}
+✔ release cannot display as current if terminal fault or recipe lock conflict observed (0.5859ms)
+✔ backward clock invalidates current freshness; new process sample expires old stock before tick (0.3364ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 227.6972

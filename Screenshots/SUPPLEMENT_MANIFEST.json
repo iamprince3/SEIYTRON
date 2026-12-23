@@ -1,0 +1,155 @@
+{
+  "screenshots": [
+    {
+      "file": "E38_Process_State_50.png",
+      "source": "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_50.png",
+      "provenance": "verified restore archive",
+      "original_size": [
+        1500,
+        1935
+      ],
+      "source_sha256": "f26be94db4535013c1858070e4c64bf2f7d45134f7b7563ce895145afa7321dc",
+      "output_sha256": "2eef2a9c99f34df983445bebe4e1a5e2d720aa7d832e287733f365fb2bcf6c5b",
+      "crop": [
+        0,
+        0,
+        1500,
+        1890
+      ],
+      "context": "Earlier visual accuracy live browser at actual MIXING state 50; 20.0 L, 29.5 C, 200 rpm, 0 units, 0.188 kWh; four chart panels; author footer removed."
+    },
+    {
+      "file": "E40_Process_State_90.png",
+      "source": "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_90.png",
+      "provenance": "verified restore archive",
+      "original_size": [
+        1500,
+        1935
+      ],
+      "source_sha256": "185d4b17460b31c6fdec115fc4ca53d42adcc00e0f5752bbc40743a5e00704d7",
+      "output_sha256": "b446f4ac859df56ed11933cf89c19f867fd1cb6104ca6b53aaa4a5969d52c60a",
+      "crop": [
+        0,
+        0,
+        1500,
+        1890
+      ],
+      "context": "Earlier visual accuracy live browser FILLING state 90; 0.0 L reactor, 20.0 L holding, 22.0 C, 0 units, 0.246 kWh; author footer removed."
+    },
+    {
+      "file": "E28_Native_Plant_State_90.png",
+      "source": "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_90.png",
+      "provenance": "verified restore archive",
+      "original_size": [
+        1600,
+        1000
+      ],
+      "source_sha256": "48d3b69e0786956205e7e68d5d2e6813f1ad7261fd29cf53b60bc2d6d39a2b8e",
+      "output_sha256": "48d3b69e0786956205e7e68d5d2e6813f1ad7261fd29cf53b60bc2d6d39a2b8e",
+      "crop": null,
+      "context": "Final production acceptance browser screenshot displaying FILLING state and 40-unit locked training plan; not native CODESYS IDE."
+    },
+    {
+      "file": "E56_V2_Actual_Detail.png",
+      "source": "Industrial_HMI_V2/V2_Actual_Detail.png",
+      "provenance": "earlier original local project file (not in restore archive)",
+      "original_size": [
+        1440,
+        1000
+      ],
+      "source_sha256": "a3b8ef382ac07a66b9a0e6ce9b3e550ed0d8f9a835d662664e8a40bc48bec78a",
+      "output_sha256": "a3b8ef382ac07a66b9a0e6ce9b3e550ed0d8f9a835d662664e8a40bc48bec78a",
+      "crop": null,
+      "context": "Original earlier V2 local browser close-up of transparent reactor, ABORTED 60.0 L, 27.4 C, 0 rpm, 0 units, modeled 0.525 kWh; controls show waiting for connection. Not proof of current live status."
+    },
+    {
+      "file": "E57_V2_Actual_Preview.png",
+      "source": "Industrial_HMI_V2/V2_Actual_Preview.png",
+      "provenance": "earlier original local project file (not in restore archive)",
+      "original_size": [
+        1440,
+        1830
+      ],
+      "source_sha256": "909e3487084f58a56d1f377d805894fffc8d3a2469f74dc7daac24c06d0e0bb4",
+      "output_sha256": "cc0f6e36e03d91318bbfd1d0e8a8628359001cb836418561845c9cabb5f3b418",
+      "crop": [
+        0,
+        0,
+        1440,
+        1785
+      ],
+      "context": "Original earlier V2 full local browser preview, ABORTED state 900, no active fault, waiting for PLC connection; 7 observed samples; author footer removed."
+    },
+    {
+      "file": "E43_Control_Mobile.png",
+      "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Control_Mobile.png",
+      "provenance": "verified restore archive",
+      "original_size": [
+        390,
+        2890
+      ],
+      "source_sha256": "ce926b47e01b83e17d2cba6b6236738e67b38056555f39651f8397bba063c102",
+      "output_sha256": "2993263aba26cf86da6f566561efaeafe9f50cc8b13caa3ab652a199acbb737c",
+      "crop": [
+        0,
+        0,
+        390,
+        2820
+      ],
+      "context": "Actual 390px mobile Control Room screenshot, native FILLING, unit count 1, 1.136 modeled kWh; author footer removed; narrow header visibly overlaps, no claim of perfect visual layout."
+    },
+    {
+      "file": "E41_Analytics_Mobile.png",
+      "source": "Industrial_HMI_V3_Accuracy/Workspace_Visual_Verification/Analytics_Mobile.png",
+      "provenance": "verified restore archive",
+      "original_size": [
+        390,
+        3323
+      ],
+      "source_sha256": "d7b0b7402ceb79409c3110cf23a436abfa6f27fe411866f2d7484ea8c04f103e",
+      "output_sha256": "d8f514cc8b43cea388e34cb9b6d175618a0a576543d0cb1ae90dc121c0eddea2",
+      "crop": [
+        0,
+        0,
+        390,
+        3235
+      ],
+      "context": "Actual 390px mobile Live Analytics from same earlier workspace check, six observed samples, 59.50 L holding; author footer removed; header overlap visible; no horizontal overflow was recorded."
+    }
+  ],
+  "archived_process_state_filenames": {
+    "Visual_Accuracy_Final": [
+      "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_110.png",
+      "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_20.png",
+      "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_40.png",
+      "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_50.png",
+      "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_80.png",
+      "Industrial_HMI_V3_Accuracy/Visual_Accuracy_Final/Process_State_90.png"
+    ],
+    "Production_Live_Acceptance": [
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_110.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_20.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_40.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_70.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance/Native_Plant_State_90.png"
+    ],
+    "Production_Live_Acceptance.transport_gap_verified_20261223085318": [
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_110.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_20.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_30.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_40.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_50.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_70.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_80.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transport_gap_verified_20261223085318/Native_Plant_State_90.png"
+    ],
+    "Production_Live_Acceptance.transfer_residual_verified_20261223090748": [
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Plant_State_110.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Plant_State_20.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Plant_State_40.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Plant_State_70.png",
+      "Industrial_HMI_V3_Accuracy/Production_Live_Acceptance.transfer_residual_verified_20261223090748/Native_Plant_State_90.png"
+    ]
+  },
+  "qualification": "No native CODESYS GUI screenshot found among audited actual files. Native_Plant_State screenshots are local browser views connected to native PLC simulator, and Native_Source_Explorer is a browser source viewer. Manual native GUI concurrent interaction explicitly not verified. File labels alone do not certify state; image content and test records control captions. State 10,60,100 no individual named screenshot located; earlier transport-gap set includes state 30; normal-speed recipe JSON observes full 10\u2013110 states without implying screenshot capture. V2 images predate final hardening; they are actual earlier project files separately hashed. All shown images were visually reviewed; crops remove only author footer, not measured panels."
+}

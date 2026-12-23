@@ -1,0 +1,17 @@
+test_current_actual_parser (test_packed_observation.PackedActualParser.test_current_actual_parser) ... ok
+test_double_quoted_packets (test_packed_observation.PackedActualParser.test_double_quoted_packets) ... ok
+test_fractional_integer_rejected (test_packed_observation.PackedActualParser.test_fractional_integer_rejected) ... ok
+test_invalid_bool (test_packed_observation.PackedActualParser.test_invalid_bool) ... ok
+test_invalid_quality (test_packed_observation.PackedActualParser.test_invalid_quality) ... ok
+test_missing_group (test_packed_observation.PackedActualParser.test_missing_group) ... ok
+test_mixed_sequence (test_packed_observation.PackedActualParser.test_mixed_sequence) ... ok
+test_negative_read_duration (test_packed_observation.PackedActualParser.test_negative_read_duration) ... ok
+test_nonfinite_real_rejected (test_packed_observation.PackedActualParser.test_nonfinite_real_rejected) ... ok
+test_odd_sequence (test_packed_observation.PackedActualParser.test_odd_sequence) ... ok
+test_slow_read (test_packed_observation.PackedActualParser.test_slow_read) ... ok
+test_truncated_group (test_packed_observation.PackedActualParser.test_truncated_group) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.004s
+
+OK

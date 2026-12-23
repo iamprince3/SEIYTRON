@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEIYTRON V3 Operations UI</title>
+<link rel="stylesheet" href="dashboard.css">
+<style>body{margin:0;background:#0a181a;color:#dbefdf;font:14px/1.5 system-ui;padding:12px max(12px,calc((100vw - 1440px)/2));}.toolbar{max-width:1440px;margin:0 auto 10px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#14282b;padding:12px;border:1px solid #30494a;border-radius:10px}.toolbar label{font-size:12px;color:#a0b8b1}.toolbar button,.toolbar select,.toolbar input{font:inherit;max-width:100%;color:#e5f8ef;border:1px solid #486e69;background:#203d3d;padding:7px 10px;border-radius:7px}.toolbar button{cursor:pointer}.toolbar button:focus-visible,.toolbar select:focus-visible,.toolbar input:focus-visible{outline:2px solid #4fd8ab}.toolbar button[disabled]{opacity:.5;cursor:default}#ops{max-width:1440px;margin:auto}#toolbar-status{font-size:12px;color:#ffd79b;flex-basis:100%;margin:0;overflow-wrap:anywhere}</style>
+</head>
+<body>
+<nav class="toolbar" aria-label="Read only data source">
+<button id="fixture" type="button">Show synthetic test fixture</button>
+<label>Open local JSON<input id="file" type="file" accept=".json,application/json"></label>
+<button id="connect" type="button">Connect loopback evidence API</button>
+<label>Recorded batch<select id="batches" disabled><option value="">Latest</option></select></label>
+<button id="clear" type="button">Clear</button>
+<p id="toolbar-status" role="status">No evidence loaded. Fixture mode is explicit; live connection requires the existing verified bridge.</p>
+</nav>
+<div id="ops"></div>
+<script src="dashboard.js"></script>
+<script src="fixture.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>

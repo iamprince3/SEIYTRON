@@ -1,0 +1,1160 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 271,
+      "sha256": "5ed773926281c5e9e5cbc43e5893aead8fa7379832e0c9d59461c8131d204b24"
+    },
+    {
+      "path": "Diagrams/architecture.png",
+      "size": 151795,
+      "sha256": "3dae1fe62566a80287a668e6b4a44850bfcfabfd59006a14ea04fe96c3577c22"
+    },
+    {
+      "path": "Diagrams/boundary.png",
+      "size": 129184,
+      "sha256": "076ad3990ca1e124e08d43971ea497200200967d7b499861b554664d088fd432"
+    },
+    {
+      "path": "Diagrams/candidate_outcomes.png",
+      "size": 106193,
+      "sha256": "bf3558555272f7eaa1822dfcb65ff7f6a8df0371f9271cc49b32c2f1f441dcb0"
+    },
+    {
+      "path": "Diagrams/model_energy.png",
+      "size": 89823,
+      "sha256": "a5e5081a346ea2c6b1d917b3063f9631412470e9508208c938f5145b18e0da6d"
+    },
+    {
+      "path": "Diagrams/Native_Trace_Six_Channels.png",
+      "size": 157343,
+      "sha256": "33aa997f6e356da12cbd72c2443b71b527e1fcccbca74ac79b120b5efc02df44"
+    },
+    {
+      "path": "Diagrams/pfd.png",
+      "size": 131285,
+      "sha256": "ac1fa72516f2b87aef888b4a03c0d41b7baa48248377d79380498902cc430ab0"
+    },
+    {
+      "path": "Diagrams/pid.png",
+      "size": 116080,
+      "sha256": "28b0d35fb469e537b1556ea03776885769be5f8cceed2fcf05b6adf284fffef9"
+    },
+    {
+      "path": "Diagrams/plan200.png",
+      "size": 119514,
+      "sha256": "aaf6480e11b15102601d5ccd2a7268fd9f50c2542756fc1954e46961e47bdded"
+    },
+    {
+      "path": "Diagrams/Process_Architecture.png",
+      "size": 74021,
+      "sha256": "d7ed51ee905326f37bc3479eebd4d4088e1d7d59fd72bf48076ec971356b2f57"
+    },
+    {
+      "path": "Diagrams/qa_hold.png",
+      "size": 138425,
+      "sha256": "56ee363f2cf7fcda7b678c3eadc8476486bb11f6280cf3a9c502c62c7e3ef391"
+    },
+    {
+      "path": "Diagrams/README.md",
+      "size": 507,
+      "sha256": "e259884e3db69c07456a5201ae93b4705404671dc7ac023511a36acaf944d6d3"
+    },
+    {
+      "path": "Diagrams/recipe_cycles.png",
+      "size": 103451,
+      "sha256": "03d9618f50394945e68bfd6635129acd907663c8f568337e3ebb59bf4dca1a20"
+    },
+    {
+      "path": "Diagrams/restore.png",
+      "size": 124349,
+      "sha256": "7bae260182c4172877195fffde4ad263a59987e34c5a83cdfe3b3ecef5feb413"
+    },
+    {
+      "path": "Diagrams/sequence.png",
+      "size": 140704,
+      "sha256": "c914df0a36d087716b984620eba8da55fc267c1d385588d9df9bd6b1c3e7a5d6"
+    },
+    {
+      "path": "Diagrams/telemetry.png",
+      "size": 130431,
+      "sha256": "26c8c5edc410aec60f668726cceeb8f627f4e574b61bc7f2a5c1664060f2a5b4"
+    },
+    {
+      "path": "Diagrams/volume_balance.png",
+      "size": 114251,
+      "sha256": "02a55993460690175d898be4fc5a779e1d23fd45c2492d6a23f37abe38ab4f9e"
+    },
+    {
+      "path": "Diagrams/Volume_Transfer.png",
+      "size": 126726,
+      "sha256": "0b8d3019ebf8c6c03cffdb87923fed1c5fbad83b1d3359641081fca9406cb9c2"
+    },
+    {
+      "path": "Diagrams/workflow.png",
+      "size": 127828,
+      "sha256": "b4a3c5e047f45f898ae496d6dcffbbaa25178f0c0458df6f276c046f1d200d12"
+    },
+    {
+      "path": "Documentation/EVIDENCE_ADDITIONS_MANIFEST.json",
+      "size": 6252,
+      "sha256": "81284f578d88f67e2afc78ac71e4fa26d726a0ce24ac5ca6aedb902dc239a84a"
+    },
+    {
+      "path": "Documentation/LOCAL_STAGE_VERIFICATION.md",
+      "size": 1313,
+      "sha256": "39dea07194dc21c71329c3212a6ee56d8993ff9c7f7c22a04a15f0215061a181"
+    },
+    {
+      "path": "Documentation/SEIYTRON_Industrial_Technical_Report.docx",
+      "size": 8616711,
+      "sha256": "bab03521e9095bde9718ec307430b83c85299e70fb7c31572eab2613a5fb0444"
+    },
+    {
+      "path": "Documentation/SEIYTRON_Industrial_Technical_Report.pdf",
+      "size": 9845629,
+      "sha256": "154f80e4ea459ec10f3a04f92e3d67683fd1da33e977ec8319572f71c5a97fe8"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Attach_To_Already_Running_PLC.py",
+      "size": 13216,
+      "sha256": "7383b633f5061eac2d32d987ce5af949a91568402b36278b2a244a5869fee255"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Final_Precision_Offline_Tests.txt",
+      "size": 1971,
+      "sha256": "4e732334a14398b890d7007de12f8c7263d2fcc5452f8d8540f88c95241d6b80"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/HARDENED_GUIDE.md",
+      "size": 3303,
+      "sha256": "af930c3a8125dcda91fc5479b9f1bd94a77d970daa1536aed9a30716b536ba26"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/HARDENED_RELEASE.json",
+      "size": 1165,
+      "sha256": "d79af32a398e1df2f53d1553f011eccf7a7c822f8a02e9a829fe3a017f561758"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Hardened_Validation.md",
+      "size": 3334,
+      "sha256": "b652e4f82a384d77bcbde438cdd942ce369e1d72b9ea5e84cf217e4b4386b99e"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/historian_analysis.py",
+      "size": 20080,
+      "sha256": "e749d18c2f951941574b28b67fa5aef8d3c4a278a02e37db2ce42bb7821361a4"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/managed_observer_reliability.py",
+      "size": 900,
+      "sha256": "e2a3293707679ecbd76d3d273cfdb1bf3bc01eaa904c4beda669c004e1855c55"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Native_GUI_Verification.json",
+      "size": 459,
+      "sha256": "43614f8a5d11031975356746bfdc66eebe8e6a7ddd9b64e2ee9444452f8a7451"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/native_snapshot_reader.py",
+      "size": 1856,
+      "sha256": "831abb335086a67cc4636dd10aeef65b9314a330f7bc8353fb8cb4b2725b5386"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/observer_runner_reliability.py",
+      "size": 5846,
+      "sha256": "384bb35943dc82dc1a7516e3b6be0b1297288b4b542307628dd666321a36f417"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/OPEN_EVIDENCE_CENTER.cmd",
+      "size": 400,
+      "sha256": "6b7a067941938308d2ad71cf61deab95db613fe84dcc1bec2e248ef86ddcb781"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/OPERATOR_GUIDE.md",
+      "size": 5587,
+      "sha256": "8e1bc9b8ff6c8b22533cf9713384969f1fbc8aa5fa266d720a49a35831cf93d4"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Operator_UI_Final_Node_Tests.txt",
+      "size": 1131,
+      "sha256": "6fac9c401d33dfbe9c858f2700d7031f2529eae22864b9ffa85f83f1a207e6af"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Packed_Observation_Offline_Tests.txt",
+      "size": 1292,
+      "sha256": "45294df900ce58eedee08b3266526533a3806ff1e0295977fa7d35258ab2b594"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/PLC_Bridge_Hardened.py",
+      "size": 15599,
+      "sha256": "5719a3fe1875614c7575a92693e2aaeae7eb346ac1edcec89fc955a1438d6d8b"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/PLC_Bridge_Visible_V3.py",
+      "size": 14744,
+      "sha256": "10a78bc93892be187c8889887bbba88eede3dcc7f7c78f4705acdfee483c9ff9"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/production_planning.py",
+      "size": 16102,
+      "sha256": "99a8fcb5b2cabc7f9a1d08611f05bd564e10d20a0c864563cc3c21f7f7d67383"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/production_service.py",
+      "size": 12321,
+      "sha256": "dcdc49c4bdf521b3cb250d51659e63053907c42e17adf8bc47d71016119d9a0c"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/PRODUCTION_VALIDATION.md",
+      "size": 9479,
+      "sha256": "875896cfdff91b71db19cf3dfb4057b9bc80353000eed3fd6f6b9291ccd445ce"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Reliability_Hardening_Evidence/Existing_Regression_Transcript.txt",
+      "size": 6467,
+      "sha256": "8ec35a5d816c34b770ff1ab2175d272b1f6ea5f759d6ec5b73dfd605fcfdf4aa"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Reliability_Hardening_Evidence/Release_HTTP_Browser_Test.json",
+      "size": 1837,
+      "sha256": "d0d9d189b15cacbc9105136d3fd034eb0549c106fa144546891c71ee53a5c2e1"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Reliability_Hardening_Evidence/Reliability_Offline_Test_Transcript.txt",
+      "size": 3296,
+      "sha256": "58d75032668dfff4d03d1b096e60e88436b33acea10e6465cb5554d4a9e3a433"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Reliability_Hardening_Evidence/Transport_Regression_Transcript.txt",
+      "size": 877,
+      "sha256": "ebbf338ad3f73efe5356ec4d3bde4b7ef6b214a3383e138049e4a3877efdac9d"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/runtime_health.py",
+      "size": 4136,
+      "sha256": "a80111118b2c1ce11efe4dadd159a72fc30f8e5b1d6c69d327c932c022ef1dd9"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/SEIYTRON_Source_Explorer.html",
+      "size": 68374,
+      "sha256": "1472bef71b4065ba29e85d30d6438d9160c55acaabe37b7986c684f6edf23538"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/server_hardened.py",
+      "size": 12468,
+      "sha256": "aa4d1c68e8cfa24f2ba7265369dd059250a57abec09f6fc1d4433e042c5c5ed3"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/E_BatchState.declaration.st",
+      "size": 347,
+      "sha256": "d0bc361d43460c48245e1c8174233022474cd78d5be1cc946f2ba37355916740"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/E_OperatingMode.declaration.st",
+      "size": 131,
+      "sha256": "8132a10e6fccddbcf455cc942cac9c7db3d548f691b74ff18a50c8045dd2bf01"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_Agitator.declaration.st",
+      "size": 231,
+      "sha256": "226fa5d26b37c751691ca859dd0e1b30b3a7c74f4a8286c17ceb76caf54ca440"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_Agitator.implementation.st",
+      "size": 454,
+      "sha256": "fda34496927d2755a4d98ebf8a29bd3e97e67e8a6b1fd869ad61bc94ee2dc3de"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_BatchRecorder.declaration.st",
+      "size": 212,
+      "sha256": "d345691404c10855af4093660a0f532f9373b7ab6c17956e208c4fdd1b6aedd6"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_BatchRecorder.implementation.st",
+      "size": 189,
+      "sha256": "04a4827e65c693418eb29a836a9adfe80c77349c45b7357afe41eab4e53aa015"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_BatchSequencer.declaration.st",
+      "size": 580,
+      "sha256": "6abbfc33b65068f44ae8841cfd952e6a4c21373187a22783a6de82f1f366434e"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_BatchSequencer.implementation.st",
+      "size": 2042,
+      "sha256": "e7cfe6299a137ce744e56f7b121147f69ea74b8c1d7a4d13e309bc1c69dc8a56"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_CIPSequence.declaration.st",
+      "size": 178,
+      "sha256": "c237c1f23ff0285a0088234db31f575771545a9cba6949fd75bc9d1dad092210"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_CIPSequence.implementation.st",
+      "size": 228,
+      "sha256": "d7456c2237684e461c9a80abb04ca28cdbc38f4223d5c6653bab3a8eaef329bb"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_DeviationMonitor.declaration.st",
+      "size": 477,
+      "sha256": "6c8bcaec584d6b5fae89032a54e87f039640e898840ee2d00e7313e0da4bd732"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_DeviationMonitor.implementation.st",
+      "size": 834,
+      "sha256": "a7fd5df10d9fa3dd4dbb442bdc72b4e6cf52a1c531dd7ef7c23708925201643f"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_FaultLatch.declaration.st",
+      "size": 272,
+      "sha256": "c7395493cd0532442eb615b2ff0b65d1dade82ca60001758265f52f160d1168e"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_FaultLatch.implementation.st",
+      "size": 498,
+      "sha256": "34084315004f6967b2a2315608d9f9a8865fe06b55e358e8714c7a1f22b2163b"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_FaultManager.declaration.st",
+      "size": 223,
+      "sha256": "f799fc26b9842cf082c7e1cf33ac6742d1b901514140e2ef6036cd8811afa031"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_FaultManager.implementation.st",
+      "size": 344,
+      "sha256": "f114c1bbb66d26cf7b690f4bfbed7ebead50eedacc0243277d4f79f3970143a2"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_FillingMachine.declaration.st",
+      "size": 223,
+      "sha256": "848e4cf36f6bb365ace02b9c894b124a26e1ec0420d266b636cfb9222a304df3"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_FillingMachine.implementation.st",
+      "size": 378,
+      "sha256": "a5e746659925f54def06a60d90fb33f89b32dfdf826d2e9e809ae3c80f912cd0"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_Interlock.declaration.st",
+      "size": 163,
+      "sha256": "e889df2eaf67414a5caf7d4350ca659ad112a4ca0f3ef118aceadefdaf8f3e72"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_Interlock.implementation.st",
+      "size": 72,
+      "sha256": "5ae94f417c96ae47e8000f6575a8ac91fdabd0c7393f6d563d4b261ba5f44b76"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_ProductionMetrics.declaration.st",
+      "size": 352,
+      "sha256": "5390830f17ad5052549dc6f8af4aef4dba116cf64cf07497ed222639a1d691a3"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_ProductionMetrics.implementation.st",
+      "size": 1306,
+      "sha256": "a129633bcdad572e3afa996409f13a89061df552c6715aa55844a55898fdda77"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_Pump.declaration.st",
+      "size": 215,
+      "sha256": "2d4e5f567c079d7c7f491ff787656c9c31469270ee3ceb768d97214fb693a77b"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_Pump.implementation.st",
+      "size": 372,
+      "sha256": "ec8fa4a46ce4ed8cc36d53cf1d5a263fe149fee762cd3dea4365b8c8d3a3137d"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_RecipeManager.declaration.st",
+      "size": 242,
+      "sha256": "1b00125d5013d814565b730a3dfc98ac49d1292826fa287f698b1e26347cd51b"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_RecipeManager.implementation.st",
+      "size": 646,
+      "sha256": "27e11f2bc561a410afd0d791e94f29437ac4fb31cb035a69b44e3874e48c0749"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_StartStop.declaration.st",
+      "size": 224,
+      "sha256": "1a2dedc38392776bc9bbeb6b76a05e0ba3cdd7ff6ca0482f3e0a48925d6401af"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_StartStop.implementation.st",
+      "size": 244,
+      "sha256": "00237d573fe891f6f5c71f41678e923ea40dc082130f8d6b6c57a7f8c8eb14ef"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_TemperatureControl.declaration.st",
+      "size": 328,
+      "sha256": "883e7a3d2311213c609d4a8a44a4cab5be9ce87e81ad30d6509eeb24784fa169"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_TemperatureControl.implementation.st",
+      "size": 694,
+      "sha256": "99ac5f7a0a94581637df6f00f97d0054c8e39c8bf30cd9ef9c98a6f14f6d2b8b"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_Valve.declaration.st",
+      "size": 178,
+      "sha256": "b296c6d7a69342606567552996725c0688a2422cdb83f9f6700579a2bcadee32"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_Valve.implementation.st",
+      "size": 297,
+      "sha256": "3e085cb45461197f69ff69bb7b83107436c3218c38837abd85ce6833cd31562a"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_VirtualPlant.declaration.st",
+      "size": 794,
+      "sha256": "e6af1cc8a7c5e72a6874b97fadc8baa31d253678120317ceb6b64780a95a4a04"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/FB_VirtualPlant.implementation.st",
+      "size": 2205,
+      "sha256": "8428df361ee82b549001eeb11504b6b389c44f2e0d468f588ab5afa0ec65b28e"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/GVL_Diagnostics.declaration.st",
+      "size": 269,
+      "sha256": "4074d5ab60cc06d563b5bbb0a0ab05016e1931cd2c466a3d2ea42d36a563beae"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/GVL_FillNumerics.declaration.st",
+      "size": 315,
+      "sha256": "e4d04d8437455e1c4609c00a5d736631611d2838f64848e6c8b773a556cf1009"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/GVL_Line.declaration.st",
+      "size": 584,
+      "sha256": "19cd285591af8b6596ab165a9c5cecd848ed17a298410ba82ae2322a5f800c13"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/GVL_OperationsSnapshot.declaration.st",
+      "size": 1510,
+      "sha256": "2f94d7f3dbf897c1f2c35b32cb3b7fab79229f766133d5b6d83428bc47796fa3"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/GVL_ProductionPlan.declaration.st",
+      "size": 385,
+      "sha256": "9ba50d33d556abf5fc24295733531f90f268d9165baa365e18562f7330960688"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/GVL_Recipes.declaration.st",
+      "size": 152,
+      "sha256": "68c78743443086dbeb4fa2852e7b5cf8ec5d3ec7e11b96445b2adb769ad0811c"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/GVL_Seiytron.declaration.st",
+      "size": 1179,
+      "sha256": "c073ad4c243a4b177609752b66075be055d837e531d3c263fc37429668b00f96"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/GVL_Visualization.declaration.st",
+      "size": 875,
+      "sha256": "377049983e04d31261a9f9de5b2386913b08bcaf4ea72cf834e37ac095078403"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/PLC_PRG.declaration.st",
+      "size": 140,
+      "sha256": "d04b14a0763a91b4d94dded86cd2561c616d8eb991d9d2fc80fc0c2a66252908"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/PLC_PRG.implementation.st",
+      "size": 805,
+      "sha256": "cbe05b62d3737cc4f92335d28feeee1f9b605a304f7d1b52a8015d6afea92b9e"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/PRG_Permissive.declaration.st",
+      "size": 86,
+      "sha256": "59b15c3157710312f309f1b10b6fa6153c391719baa979b1c04af6de44355b46"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/PRG_Seiytron.declaration.st",
+      "size": 1054,
+      "sha256": "6ea85d49d38f211e1c993db830b96e68d3911f1401c46f45e7d1cdf4831011cc"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/PRG_Seiytron.implementation.st",
+      "size": 28408,
+      "sha256": "1bab5049f960e6991aade791260a5674e39246f10b221944d2633ab532581d7b"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/source_manifest.json",
+      "size": 5003,
+      "sha256": "03ef8fed6b311377847751163a06730e1a864c17b57ba7b1c970d51e10857154"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/ST_BatchRecipe.declaration.st",
+      "size": 217,
+      "sha256": "998eff5a95c40270e31b8bf095501b6041533baf0011dccf821f3f9eb02faa27"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/ST_BatchRecord.declaration.st",
+      "size": 331,
+      "sha256": "292ce6eb84bb043c9cc12b3eabdf74842ee488acdf6c35e314a6d9bee274d2d4"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/ST_EquipmentStatus.declaration.st",
+      "size": 131,
+      "sha256": "8e55de7b7dc37dd0e45a7be5560400885fa68bca69e9ece420f0d121874c9ee3"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/ST_ProductionMetrics.declaration.st",
+      "size": 364,
+      "sha256": "9cf470c508232ffc5809e7e1820c991b0e735f232fd253dfdb9bd153daa9018b"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Start_Hardened.ps1",
+      "size": 5945,
+      "sha256": "50149821522e92295596380163fb609b69d35ab356f43f87ecf9af74372f6a31"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/START_SEIYTRON_HARDENED.cmd",
+      "size": 83,
+      "sha256": "b61190c3f7a02b7a5c35b85e94f1b7043906d205d5e6603f9f572bd7976c3d00"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/test_native_atomic_retry.py",
+      "size": 1765,
+      "sha256": "767875ef0f95dad7360fff1af02eaed55eaa45fbb9e2419debd87f63d65332c5"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/test_packed_observation.py",
+      "size": 2577,
+      "sha256": "894f25b2b87d6c1e2519907193e5e2ab1d35ac10d495a490fed372cfc6d91f4f"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/test_production_planning.py",
+      "size": 7040,
+      "sha256": "3112cb534a45019f385bcc125d0fbb7d1ff3d004e673c74322262002d345a6dc"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/test_production_service.py",
+      "size": 11477,
+      "sha256": "36f5e25f61cd274c88afee1a51929d12a9b440c9419026163d29c2c48b3ad268"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/test_reliability.py",
+      "size": 8262,
+      "sha256": "b1cca48497f0f4d2e91d9dde597b60b8f99f66898beb2fab824db98911025366"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/test_transfer_precision.py",
+      "size": 1890,
+      "sha256": "dfcb4ba1ec113ad02ab945049d7b5f6840e44d12dba1325a31a70352d3cd4629"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/test_transport_reliability.py",
+      "size": 3714,
+      "sha256": "d7179972d6515856dc6a387f486d4fec893d952577cbdf0f5d30ee09de36d8bc"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/VIEW_SOURCE.cmd",
+      "size": 57,
+      "sha256": "c5c6747c58c72a1fb918d61d6491b43211173aebea23b17e8df35a3e2e6c2dc6"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web/operator-ui.js",
+      "size": 16153,
+      "sha256": "8b0d5b5893dd06ff2add4bb0b7579a0161f8759f9867d9805662d5699c1a381d"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web/operator-ui.test.mjs",
+      "size": 4748,
+      "sha256": "d860a0e094f94b5ef556f0e40be0a8183e6780249f04e326e246f146843b4d45"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/addons/twin3d/factory-layer.mjs",
+      "size": 14982,
+      "sha256": "2366144aa0bce88bd0ead843437aae50afb8baf9c439579368f2340eaa774273"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/addons/twin3d/telemetry.mjs",
+      "size": 11452,
+      "sha256": "20b6f6e8b74e6573a68d135c02a998de87c085770a1353486847ea1bb529c85e"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/app.js",
+      "size": 37804,
+      "sha256": "2b08e6ecd3a0eb7d5d9f0689f1b55cde5bed2490ee1f2145bf60f12009305f02"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/index.html",
+      "size": 10062,
+      "sha256": "c41afd7bea0d8c34605c93a3d00cd585392f2d338115ae0ae4161f679ce94c3d"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/operator-ui.css",
+      "size": 5210,
+      "sha256": "98a58bc691864da2b418476575ad5a2181f26a750d0a9f5dc12af6fbc101c269"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/operator-ui.js",
+      "size": 16153,
+      "sha256": "8b0d5b5893dd06ff2add4bb0b7579a0161f8759f9867d9805662d5699c1a381d"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/source-explorer.css",
+      "size": 1405,
+      "sha256": "03011f14ffa7ad4d89938974a6648eca96c404e55abe045700331c450a255419"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/source-explorer.html",
+      "size": 67005,
+      "sha256": "aa2da97d09f0e0cb7600d717396aaf396486442bc9b31b36eb168448d109059b"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/style.css",
+      "size": 13946,
+      "sha256": "4b56273d78b8e57b84b522a46df16031697a3db7ef89174fbe8ea703e1b155c4"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/vendor/OrbitControls.js",
+      "size": 40918,
+      "sha256": "e7fca2fe9e7670a828af9b28084669a5909445b7f36f1f26cee9bf8f2961c32c"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/vendor/THREE-LICENSE.txt",
+      "size": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/vendor/three.core.js",
+      "size": 1474799,
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/web_hardened/vendor/three.module.js",
+      "size": 658900,
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/analytics/__init__.py",
+      "size": 69,
+      "sha256": "bbaf6b9c5f13fe3514fd1d3ff12e22e0708fc2191693edaba5209238eca09901"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/analytics/analytics.py",
+      "size": 26292,
+      "sha256": "0fdb0ec88c99cae88b55ac82fc295629aa50803e420ffd48e10e1fba072255d9"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/analytics/model_readiness.py",
+      "size": 3184,
+      "sha256": "0d326bf1b26d16d85d7f88186f4fdf74037d6cd53d0edbbf16b1388408a14d17"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/analytics/README.md",
+      "size": 7638,
+      "sha256": "9f11ea81e9d407eba37349b2ef53439ea5cf8e4b82a771395a8e3cc14f216cf8"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/analytics/REFERENCE_SUMMARY.json",
+      "size": 46328,
+      "sha256": "7c601dc303028d4634da50afc3f9c6cd7012298fefd0e9999d42265b4cbe288b"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/analytics/TEST_RESULTS.txt",
+      "size": 3737,
+      "sha256": "5db04c07f724d646925b44c9513cd9b50744fd926ab4e45605ada1dacf0a07ec"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/analytics/tests/test_analytics.py",
+      "size": 13960,
+      "sha256": "11456fbef47832db19d0f24a4daf6122ac26219fb8b497495ff8510215b869c5"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/analytics/tests/test_model_readiness.py",
+      "size": 2168,
+      "sha256": "00bb05a52c23b8bcfe8f26bd4c748fc5e5debc904944983f58396e0bf2c7a353"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/io_gateway/__init__.py",
+      "size": 54,
+      "sha256": "e25b87153dbc784f04c9914a355e62ae0fb6df5b353af96878e6a2d9c42b0dec"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/io_gateway/read_api.py",
+      "size": 7978,
+      "sha256": "2c3ec0aaf5b0c0483b05d4090b724499fe05792cf4fa5d58232297e7641c7308"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/io_gateway/README.md",
+      "size": 1827,
+      "sha256": "b9ca338ae573b6d3440305210fbf468f731377fd484362e9da6e36e3079ff8eb"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/io_gateway/telemetry.py",
+      "size": 6753,
+      "sha256": "98bfe3a3c35bf6418b8aa7ecc18281e56679d20ea6fcc226f990a25f7cf089a0"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/mes/__init__.py",
+      "size": 121,
+      "sha256": "e080ea51bbb162f233de6395973b5343270f68fbb18f8c8eb0b53faac7e12cf6"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/mes/__main__.py",
+      "size": 3162,
+      "sha256": "bad872f11eb4ca45dba9126861be14796b362497c63b58bb4648acec8c02731a"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/mes/mes.py",
+      "size": 24900,
+      "sha256": "a3a2d6bfbb17871751d3768cab4550d640ce833b407923aace612bb9997149b0"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/mes/README.md",
+      "size": 6415,
+      "sha256": "ad65478113a9a7fef5e35215363fb4d5865331d94d56b25b541df653e8e3eb0a"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/mes/TEST_RESULTS.txt",
+      "size": 3097,
+      "sha256": "c7a45bbcefa225590afc6b773ad76067ed9e5d287c0c649df0826d8d848b9a59"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/mes/tests/test_entrypoint.py",
+      "size": 1596,
+      "sha256": "7ade81a05887bd8d4015507e50c1b284d96378bf5d1433a4a5e688d7314b4fb8"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/mes/tests/test_mes.py",
+      "size": 12940,
+      "sha256": "1b49e205c6c9515d3921d31a033b007ee3c7b7284db207e8b50a2d178e049866"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/native_hmi/GVL_OperationsSnapshot.st",
+      "size": 688,
+      "sha256": "8be0607aecb96312601593d4b09d7fa6d4a1589847de3b4cda90e2e12b2c99af"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/native_hmi/PRG_OperationsSnapshot.declaration.st",
+      "size": 63,
+      "sha256": "edf59100cefb97bb3474f77c305afb3d26cc85f93c25500c9e06d652452e6da4"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/native_hmi/PRG_OperationsSnapshot.implementation.st",
+      "size": 2082,
+      "sha256": "a221385d102bb6d50d15c87c3cfe0937a8a0e8494682af89d39fd8681c0140b7"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/native_hmi/README.md",
+      "size": 1575,
+      "sha256": "128fd172b1445534c1241d6452e1d92ed2b17eff48da84c292076c19d3a0a29e"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/native_hmi/snapshot_tag_map.json",
+      "size": 1143,
+      "sha256": "48d1940aa8ce7e9478de5ba240f14421f112bbee26dd4a8011aff546d5b8ea3f"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/reporting/__init__.py",
+      "size": 59,
+      "sha256": "befba37c37a893c1f49257de6fb18819e1ae24d6489214516801e9cf83b6dac8"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/reporting/batch_pdf.py",
+      "size": 6282,
+      "sha256": "30d600873474ce315b00abbef5bfb302b32d6ef01c78761b5c600b46894b5286"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/reporting/README.md",
+      "size": 800,
+      "sha256": "dc06bf695824a7e7f4b1b260d5772cfdf145a8435193e51138f275114b16a37d"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/twin3d/factory-layer.mjs",
+      "size": 14982,
+      "sha256": "2366144aa0bce88bd0ead843437aae50afb8baf9c439579368f2340eaa774273"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/twin3d/README.md",
+      "size": 10290,
+      "sha256": "43b790e6a06c3c92352ef9c98778a84d83ac3cbbb210d0fc6536b7c3c67b74e9"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/twin3d/telemetry.mjs",
+      "size": 11452,
+      "sha256": "20b6f6e8b74e6573a68d135c02a998de87c085770a1353486847ea1bb529c85e"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/twin3d/TEST_RESULTS.txt",
+      "size": 3070,
+      "sha256": "5caa2d502246b1d211841e2152f941f94219d06443ac8d99cbab4288198b72ec"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/twin3d/twin3d.test.mjs",
+      "size": 15566,
+      "sha256": "7839b1f1c6bf7749a800458df8db848b0c7e687754c6892eb69ef4d5000dbfdd"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/build_fixture.py",
+      "size": 2587,
+      "sha256": "bb57fbd36c45ad2402b329260311375c0ece117651c42d8b8f1c89c293f6aed1"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/dashboard.css",
+      "size": 3990,
+      "sha256": "226404806c6aae67677339b7bec22cd3b26292580c8ef244e9d9305cd6f96b2e"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/dashboard.js",
+      "size": 21409,
+      "sha256": "0eef462e338665126fec41430eeab07f194a623156ab440aa6277c23d44fc872"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/fixture.js",
+      "size": 18516,
+      "sha256": "a978bc0925e3e6b6d3091b5bd8f10e260367c964833d16268f679338c5f37634"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/index.html",
+      "size": 1819,
+      "sha256": "7d5ac510ef2aed05a49b98fa80a4236cd9716ca4bc02b67383893d85edcd9b02"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/preview.js",
+      "size": 3735,
+      "sha256": "ecc6a264432f9f200d9769fbe1ea7a1ea871e2d05c67b9a10f9c0aa7bde08594"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/README.md",
+      "size": 5650,
+      "sha256": "41ce240b53a9202387e052bc01e83cb5e8493a19275f2cb3bd84334019436742"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/TEST_RESULTS.txt",
+      "size": 2046,
+      "sha256": "fd443d0ca561f5b2ecd9f948fde0fe720d37d16caaced407b532854d7f32a771"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/tests/dashboard.test.js",
+      "size": 9414,
+      "sha256": "21e319af28d37ca7fc366b23467726585121787f88c331795294249bee5999ec"
+    },
+    {
+      "path": "Industrial_V3_Staging/baseline.py",
+      "size": 3124,
+      "sha256": "79a064600aa1106538d1c30fd6eeaedfde88c00bb0b9ead1f2f98ca872232e00"
+    },
+    {
+      "path": "Industrial_V3_Staging/build_historical_preview.py",
+      "size": 3784,
+      "sha256": "78d5f3a30b9a1b349051b9c3b202b88b768878c38e02f97182ac09c6c53b7d0e"
+    },
+    {
+      "path": "Industrial_V3_Staging/cli.py",
+      "size": 3912,
+      "sha256": "546c95297443a6b65dc929f38bd11c3955e1d3ddd32ff7bca5e561e86499e98f"
+    },
+    {
+      "path": "Industrial_V3_Staging/COMBINED_TEST_RESULTS.txt",
+      "size": 20979,
+      "sha256": "a1d1dd4302c649de1697a2ee4988a6ccf47b3da1d4f094f6a97f827cef283641"
+    },
+    {
+      "path": "Industrial_V3_Staging/COMBINED_TEST_SUMMARY.json",
+      "size": 1133,
+      "sha256": "1288607070b87a1762990fdf444b5c32e322bc65771737584254ddfc6cdc74bc"
+    },
+    {
+      "path": "Industrial_V3_Staging/FINAL_INTEGRATION_COMMANDS.md",
+      "size": 6527,
+      "sha256": "98bff72c658096e15e473a2510d6cebecdbf782d48ef0919ef5422b510d2c9f1"
+    },
+    {
+      "path": "Industrial_V3_Staging/integration_preflight.py",
+      "size": 7879,
+      "sha256": "8d9be1c7d4c24d4d9d86e59467dc0b6df51bf9728d8d0ca4c07d7cdf1c6ae253"
+    },
+    {
+      "path": "Industrial_V3_Staging/INTEGRATION_README.md",
+      "size": 7785,
+      "sha256": "326f6c896407856430ca6980d453ab8a8e133d1e84f9e97ce8909fdd51d96f25"
+    },
+    {
+      "path": "Industrial_V3_Staging/live_acceptance.py",
+      "size": 8136,
+      "sha256": "5ee77f19cf2e71fef56f7ed8466fca38fd31062425cb37575830b0f5447f93ec"
+    },
+    {
+      "path": "Industrial_V3_Staging/observer_runner.py",
+      "size": 4413,
+      "sha256": "321cf090e934ccbaf0f8dcd70c8195e4b8ff7ae654e7147375e2cea0ce7e3d00"
+    },
+    {
+      "path": "Industrial_V3_Staging/operations.py",
+      "size": 21910,
+      "sha256": "f9b63f87604e44f3be18a3f1a2371a202ef547af3c97055defd39e4bd72b2eaa"
+    },
+    {
+      "path": "Industrial_V3_Staging/README.md",
+      "size": 5791,
+      "sha256": "0a84a002a34ec88905c0a286652abd49c1d29256f16201a6c4c4b0fcfd7fd2e7"
+    },
+    {
+      "path": "Industrial_V3_Staging/reference/Native_Operational_Trace.csv",
+      "size": 9058,
+      "sha256": "757876efec3965af0b6738454c9f08556a884fdad2809ca92ac270345e90ca75"
+    },
+    {
+      "path": "Industrial_V3_Staging/reference/reference_summary.json",
+      "size": 7875,
+      "sha256": "5e139bf8191ba632abb8d9a0c66c99d97259d0af300d6f6e88fdba54a45de1fd"
+    },
+    {
+      "path": "Industrial_V3_Staging/RUN_OFFLINE_CHECKS.py",
+      "size": 2498,
+      "sha256": "f5e78a59a37b4045888c4d54cdc6069392bed47005771b78951679ff74fc15f7"
+    },
+    {
+      "path": "Industrial_V3_Staging/tag_map.json",
+      "size": 969,
+      "sha256": "aed0d82ce7aa899a55b5dcac7441f4de49dc9d5d07dcd54f61709469186598ca"
+    },
+    {
+      "path": "Industrial_V3_Staging/TEST_RESULTS.txt",
+      "size": 2983,
+      "sha256": "73c7a7e934a844868cf5ad5290b5e2fbff5fe59a58c7954671178972d21d7294"
+    },
+    {
+      "path": "Industrial_V3_Staging/tests/test_cli.py",
+      "size": 1330,
+      "sha256": "0219dc2e6822a9982d9216a3e12377027e7593bc19afca82650361d1782870b0"
+    },
+    {
+      "path": "Industrial_V3_Staging/tests/test_cross_modules.py",
+      "size": 3409,
+      "sha256": "e79d2b8547e24c2de08d34840885b7a18868c77fdefc97e8a1796e8724706a32"
+    },
+    {
+      "path": "Industrial_V3_Staging/tests/test_gateway.py",
+      "size": 6863,
+      "sha256": "cc4cd75b3af89290c09a5adb8634cf89158afdee7578e5b33a3dfb2ff26ac763"
+    },
+    {
+      "path": "Industrial_V3_Staging/tests/test_live_acceptance.py",
+      "size": 3295,
+      "sha256": "6fe933a40926ced5f7e3e8a59cb79ae6826d70ac4af758f075fdf799b49d52df"
+    },
+    {
+      "path": "Industrial_V3_Staging/tests/test_observer.py",
+      "size": 3199,
+      "sha256": "93472a9de1d94a586a7d71e4699ad82b14fdf3246dd088862c3da654009af61a"
+    },
+    {
+      "path": "Industrial_V3_Staging/tests/test_operations.py",
+      "size": 10619,
+      "sha256": "31a0cc936bcfad50514db9bf0ad3bb7eab2dbaa63e2ed640428a46aaed830bd6"
+    },
+    {
+      "path": "Industrial_V3_Staging/tests/test_preflight.py",
+      "size": 3074,
+      "sha256": "74439140f8402dc1576ce68310e84043655549a23b270739b7a9efb29b01c583"
+    },
+    {
+      "path": "Industrial_V3_Staging/tests/test_reporting.py",
+      "size": 1457,
+      "sha256": "aa10300a355e4e31c39a72757495623c2c23c3ae9621a17708098ff3be471d9c"
+    },
+    {
+      "path": "Media/SEIYTRON_LinkedIn_Project_Carousel.pdf",
+      "size": 742878,
+      "sha256": "d8551cf0ffa03c592201527aa55a926febd4a0176ec11ea21d1dd2e6d75f0610"
+    },
+    {
+      "path": "Media/SEIYTRON_Project_Overview.png",
+      "size": 266211,
+      "sha256": "dca6b9e8be700d55caf34408a28c4caad8048e2d3c84f4c90abc9c2a0382fcdd"
+    },
+    {
+      "path": "PUBLICATION_GATES.md",
+      "size": 1791,
+      "sha256": "60766bedc7a41befb0457af5dae77292dc7c8c2d7ce072fcec23c97eeddd3d1c"
+    },
+    {
+      "path": "README.md",
+      "size": 6428,
+      "sha256": "04d32da61b411b96eab20f2627ff8007daa58e1082181674ea31dfd78f8bac8b"
+    },
+    {
+      "path": "Screenshots/01-hardened-control-room.png",
+      "size": 276613,
+      "sha256": "5cc01d7f494bad6e2cd80e464ea867eed10c1088dddc37f429eb84304282d8d4"
+    },
+    {
+      "path": "Screenshots/02-hardened-analytics.png",
+      "size": 146851,
+      "sha256": "09f83936b26e559b0bb379e7b654911360bcd7f4170c0246c5f393cb7bdee0f2"
+    },
+    {
+      "path": "Screenshots/03-stale-connection-diagnostics.png",
+      "size": 151068,
+      "sha256": "d1c43ef809532a2ee1b60148a2a9a3f2f889608e1ca71503696509d043b04fa5"
+    },
+    {
+      "path": "Screenshots/04-previous-native-state-20.png",
+      "size": 349784,
+      "sha256": "138223f131f678752c596e82c17d964fd4e16cbcc0f4d3002837bfedf3993afc"
+    },
+    {
+      "path": "Screenshots/05-previous-native-state-40.png",
+      "size": 351032,
+      "sha256": "2e6ee6da96f7f4d7c89a25045d60dc71a56cf1114ad3d2ce471ec670d7d7af2b"
+    },
+    {
+      "path": "Screenshots/06-previous-native-state-80.png",
+      "size": 351823,
+      "sha256": "9269972f0a278c3703ddaa88663636867954baebce98b73bd80229e1cf227c61"
+    },
+    {
+      "path": "Screenshots/07-previous-native-complete.png",
+      "size": 356926,
+      "sha256": "d8b1df3f42639a6a69425c37b6a3f743f3204ba1a54dbccff8cca80b5658b91a"
+    },
+    {
+      "path": "Screenshots/08-logistics-view.png",
+      "size": 105382,
+      "sha256": "5b7780acb4810a4a3d657e70e52159ae93552fe330aadbe8524df13898ff7fa8"
+    },
+    {
+      "path": "Screenshots/09-reactor-closeup.png",
+      "size": 329706,
+      "sha256": "2b55139e149490c21d058e257f51b12951b5a807a1bc6abc93da656ebffa5bd2"
+    },
+    {
+      "path": "Screenshots/10-filling-closeup.png",
+      "size": 316558,
+      "sha256": "a85039169ca067aa80c99fedd9f1ccef59842abe3f76d14a46847ab467d463e2"
+    },
+    {
+      "path": "Screenshots/11-plan-lock.png",
+      "size": 243803,
+      "sha256": "951feaee611cb0a3b89de3eef0499603e27af8fe3a66f9185f5a162867192e8a"
+    },
+    {
+      "path": "Screenshots/12-operator-stop.png",
+      "size": 234859,
+      "sha256": "0859dde723f61ae1c3e141cb6cb8c887cfa3dab4c9624cb7fb894bfbeffca4ce"
+    },
+    {
+      "path": "Screenshots/13-connect-plc.png",
+      "size": 74461,
+      "sha256": "322ea2efb9218fec3553d8a7b5be8826e46533b22421d33af21902ea097af123"
+    },
+    {
+      "path": "Screenshots/14-source-explorer.png",
+      "size": 49093,
+      "sha256": "e7713d7ef08a12e2e888276958522277786997c3e001243277bc9d818a851e7b"
+    },
+    {
+      "path": "Screenshots/15-holding-state.png",
+      "size": 195142,
+      "sha256": "c0620779e158f52c8be355c46c10c578264198573c5d5efcb0f4edd69b0c4e81"
+    },
+    {
+      "path": "Screenshots/16-completed-40.png",
+      "size": 233939,
+      "sha256": "09b3da19e612740ca9a43bc03eebe658b18f141b02145d2fb85114e62c6f6fc6"
+    },
+    {
+      "path": "Screenshots/17-E38_Process_State_50.png",
+      "size": 350491,
+      "sha256": "2eef2a9c99f34df983445bebe4e1a5e2d720aa7d832e287733f365fb2bcf6c5b"
+    },
+    {
+      "path": "Screenshots/18-E40_Process_State_90.png",
+      "size": 349936,
+      "sha256": "b446f4ac859df56ed11933cf89c19f867fd1cb6104ca6b53aaa4a5969d52c60a"
+    },
+    {
+      "path": "Screenshots/19-E28_Native_Plant_State_90.png",
+      "size": 194146,
+      "sha256": "48d3b69e0786956205e7e68d5d2e6813f1ad7261fd29cf53b60bc2d6d39a2b8e"
+    },
+    {
+      "path": "Screenshots/20-E56_V2_Actual_Detail.png",
+      "size": 420857,
+      "sha256": "a3b8ef382ac07a66b9a0e6ce9b3e550ed0d8f9a835d662664e8a40bc48bec78a"
+    },
+    {
+      "path": "Screenshots/21-E57_V2_Actual_Preview.png",
+      "size": 339203,
+      "sha256": "cc0f6e36e03d91318bbfd1d0e8a8628359001cb836418561845c9cabb5f3b418"
+    },
+    {
+      "path": "Screenshots/22-E43_Control_Mobile.png",
+      "size": 130579,
+      "sha256": "2993263aba26cf86da6f566561efaeafe9f50cc8b13caa3ab652a199acbb737c"
+    },
+    {
+      "path": "Screenshots/23-E41_Analytics_Mobile.png",
+      "size": 128593,
+      "sha256": "d8f514cc8b43cea388e34cb9b6d175618a0a576543d0cb1ae90dc121c0eddea2"
+    },
+    {
+      "path": "Screenshots/24-evidence-center-held-batch-excerpt.png",
+      "size": 63975,
+      "sha256": "04d5aa559e7497e843a0d10f2ce1c5e8001d5cc65ddf139267dc06f4b57a5da7"
+    },
+    {
+      "path": "Screenshots/25-confirmed-native-plan-lock.png",
+      "size": 231162,
+      "sha256": "126a5bb5ef5d5f1989b9c82524bd683b0d6e161658730134904985b10ce5b790"
+    },
+    {
+      "path": "Screenshots/ADDITIONAL_EVIDENCE.md",
+      "size": 710,
+      "sha256": "4102dc240d6407995fa199b201deaf094dc2abcc95916e20c6ccb1893d01b621"
+    },
+    {
+      "path": "Screenshots/README.md",
+      "size": 524,
+      "sha256": "65d4c4796a305ea9faf205afe69bcaa3408c33f0db409b40474f551deaab7caa"
+    },
+    {
+      "path": "Screenshots/SUPPLEMENT_MANIFEST.json",
+      "size": 8449,
+      "sha256": "6d6b0b8222fa9356ef756c68e357f9f5de4efa138037cdda2e4c2ab09cfb28f7"
+    },
+    {
+      "path": "STAGE_MANIFEST.json",
+      "size": 55072,
+      "sha256": "5f6bd541a5a694a4849bb665e192237958ba36e677a03c0cbabcabcd1fc85701"
+    },
+    {
+      "path": "Testing/Native_Trace/Measured_Recipe_Results.csv",
+      "size": 193,
+      "sha256": "75a053083deae6ecd2136f068260769e408e492b1b2ed01d5948f6e770d98c75"
+    },
+    {
+      "path": "Testing/Native_Trace/Native_Trace_Recording.csv",
+      "size": 17313,
+      "sha256": "eb84d79358e8dd10f95eece4120b7e15d7b28a11d2a47b5aac435640f23c9400"
+    },
+    {
+      "path": "Testing/README.md",
+      "size": 1448,
+      "sha256": "5ca3a424a55e569a30d83e0d7bfef0ea59bdcb85433194d39f2b5d90079679fd"
+    },
+    {
+      "path": "Testing/Screenshot_Inventory.json",
+      "size": 20852,
+      "sha256": "ad5f804a4fec74707f6614822d676015aa2bbe8ce6da7726fc98d9fbb21c009e"
+    },
+    {
+      "path": "Testing/Validation_Case_Register.json",
+      "size": 208542,
+      "sha256": "3399aa81978f5fafdc95c69f8e68e6a8f5c701256b93cdc7111dc435c0d166f3"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 650,
+      "sha256": "ad0e59c360aae81ee8ed5b9fdd036ac5e338c1dff961f8f0098eee927857f14a"
+    }
+  ],
+  "manifest_self_excluded": true
+}

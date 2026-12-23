@@ -1,0 +1,48 @@
+{
+  "groups": [
+    {
+      "group": "Core + gateway + report + cross-module + integration scripts",
+      "status": "PASS",
+      "executed": 81,
+      "passed": 81,
+      "seconds": 7.604,
+      "exit_code": 0
+    },
+    {
+      "group": "MES planning and maintenance",
+      "status": "PASS",
+      "executed": 32,
+      "passed": 32,
+      "seconds": 7.565,
+      "exit_code": 0
+    },
+    {
+      "group": "Analytics and model readiness",
+      "status": "PASS",
+      "executed": 48,
+      "passed": 48,
+      "seconds": 0.756,
+      "exit_code": 0
+    },
+    {
+      "group": "Read-only operations UI",
+      "status": "PASS",
+      "executed": 30,
+      "passed": 30,
+      "seconds": 0.436,
+      "exit_code": 0
+    },
+    {
+      "group": "Three.js optional visual layer",
+      "status": "PASS",
+      "executed": 31,
+      "passed": 31,
+      "seconds": 0.363,
+      "exit_code": 0
+    }
+  ],
+  "executed": 222,
+  "passed": 222,
+  "wall_seconds": 16.738,
+  "qualification": "Offline tests, synthetic fixture plus earlier historical trace; no live Windows PLC/webGL tests."
+}

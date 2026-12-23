@@ -1,0 +1,42 @@
+test_end_to_end_fixture_cli (test_cli.CLITest.test_end_to_end_fixture_cli) ... ok
+test_bad_schema (test_operations.TestHistorical.test_bad_schema) ... ok
+test_real_reference (test_operations.TestHistorical.test_real_reference) ... ok
+test_abort (test_operations.TestLedger.test_abort) ... ok
+test_conflicting_duplicate (test_operations.TestLedger.test_conflicting_duplicate) ... ok
+test_contradiction_after_release (test_operations.TestLedger.test_contradiction_after_release) ... ok
+test_count_mismatch (test_operations.TestLedger.test_count_mismatch) ... ok
+test_diagnostic_freshness (test_operations.TestLedger.test_diagnostic_freshness) ... ok
+test_duplicate_release (test_operations.TestLedger.test_duplicate_release) ... ok
+test_duplicate_shipment (test_operations.TestLedger.test_duplicate_shipment) ... ok
+test_duplicate_snapshot (test_operations.TestLedger.test_duplicate_snapshot) ... ok
+test_expired_good (test_operations.TestLedger.test_expired_good) ... ok
+test_fault (test_operations.TestLedger.test_fault) ... ok
+test_future (test_operations.TestLedger.test_future) ... ok
+test_gapped_source (test_operations.TestLedger.test_gapped_source) ... ok
+test_malformed_value (test_operations.TestLedger.test_malformed_value) ... ok
+test_mass_error (test_operations.TestLedger.test_mass_error) ... ok
+test_missing_start (test_operations.TestLedger.test_missing_start) ... ok
+test_mode_separation (test_operations.TestLedger.test_mode_separation) ... ok
+test_new_runtime_identity (test_operations.TestLedger.test_new_runtime_identity) ... ok
+test_no_automatic_release (test_operations.TestLedger.test_no_automatic_release) ... ok
+test_no_real_dealer (test_operations.TestLedger.test_no_real_dealer) ... ok
+test_no_real_reviewer (test_operations.TestLedger.test_no_real_reviewer) ... ok
+test_normal_20 (test_operations.TestLedger.test_normal_20) ... ok
+test_normal_40 (test_operations.TestLedger.test_normal_40) ... ok
+test_normal_60 (test_operations.TestLedger.test_normal_60) ... ok
+test_out_of_order (test_operations.TestLedger.test_out_of_order) ... ok
+test_overship_atomicity (test_operations.TestLedger.test_overship_atomicity) ... ok
+test_persistence (test_operations.TestLedger.test_persistence) ... ok
+test_report_integrity (test_operations.TestLedger.test_report_integrity) ... ok
+test_runtime_counter_reset (test_operations.TestLedger.test_runtime_counter_reset) ... ok
+test_split_dispatch_and_trace (test_operations.TestLedger.test_split_dispatch_and_trace) ... ok
+test_stale_flag (test_operations.TestLedger.test_stale_flag) ... ok
+test_tag_mapping (test_operations.TestLedger.test_tag_mapping) ... ok
+test_terminal_immutable (test_operations.TestLedger.test_terminal_immutable) ... ok
+test_terminal_unlocked (test_operations.TestLedger.test_terminal_unlocked) ... ok
+test_unobserved_terminal_reset (test_operations.TestLedger.test_unobserved_terminal_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.564s
+
+OK

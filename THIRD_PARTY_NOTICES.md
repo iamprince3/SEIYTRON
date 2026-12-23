@@ -1,0 +1,3 @@
+# Third-party notices
+
+The unchanged Three.js distribution and OrbitControls are vendored with the corresponding MIT license preserved in `Industrial_HMI_V3_Accuracy/web_hardened/vendor/THREE-LICENSE.txt`. No other third-party license is assigned or inferred. Local CODESYS IDE/runtime, libraries and project archives are not supplied as part of the public stage. The native binary's template provenance is known only by matching initial original/copy hashes; redistribution and hidden metadata are not independently attested. No application-wide license has been assigned. Do not represent the portfolio as affiliated with a pharmaceutical company.

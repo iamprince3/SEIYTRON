@@ -1,0 +1,47 @@
+test_future_heartbeat (__main__.HistorianStartGateTests.test_future_heartbeat) ... ok
+test_idle_current_run (__main__.HistorianStartGateTests.test_idle_current_run) ... ok
+test_missing_db (__main__.HistorianStartGateTests.test_missing_db) ... ok
+test_non_idle (__main__.HistorianStartGateTests.test_non_idle) ... ok
+test_stale (__main__.HistorianStartGateTests.test_stale) ... ok
+test_wrong_run (__main__.HistorianStartGateTests.test_wrong_run) ... ok
+test_all_fingerprints (__main__.HistorianTests.test_all_fingerprints) ... ok
+test_chart_actual_points_and_terminal (__main__.HistorianTests.test_chart_actual_points_and_terminal) ... ok
+test_corrupt_terminal_not_in_benchmark (__main__.HistorianTests.test_corrupt_terminal_not_in_benchmark) ... ok
+test_hash_verified_eligible_benchmark (__main__.HistorianTests.test_hash_verified_eligible_benchmark) ... ok
+test_held_batch_not_in_benchmark (__main__.HistorianTests.test_held_batch_not_in_benchmark) ... ok
+test_integrity_mismatch (__main__.HistorianTests.test_integrity_mismatch) ... ok
+test_interactive_links (__main__.HistorianTests.test_interactive_links) ... ok
+test_invalid_limit (__main__.HistorianTests.test_invalid_limit) ... ok
+test_limit (__main__.HistorianTests.test_limit) ... ok
+test_no_credit_for_gap (__main__.HistorianTests.test_no_credit_for_gap) ... ok
+test_no_fake_source (__main__.HistorianTests.test_no_fake_source) ... ok
+test_readonly (__main__.HistorianTests.test_readonly) ... ok
+test_real_gap_in_mock_evidence (__main__.HistorianTests.test_real_gap_in_mock_evidence) ... ok
+test_run_id_query_is_bounded (__main__.HistorianTests.test_run_id_query_is_bounded) ... ok
+test_safe_html (__main__.HistorianTests.test_safe_html) ... ok
+test_wrong_run (__main__.HistorianTests.test_wrong_run) ... ok
+test_bad_read_time (__main__.RuntimeTests.test_bad_read_time) ... ok
+test_bad_source (__main__.RuntimeTests.test_bad_source) ... ok
+test_boolean_heartbeat (__main__.RuntimeTests.test_boolean_heartbeat) ... ok
+test_exit_current_session (__main__.RuntimeTests.test_exit_current_session) ... ok
+test_expired (__main__.RuntimeTests.test_expired) ... ok
+test_fresh (__main__.RuntimeTests.test_fresh) ... ok
+test_future (__main__.RuntimeTests.test_future) ... ok
+test_inconsistent_native_process_value (__main__.RuntimeTests.test_inconsistent_native_process_value) ... ok
+test_missing_session (__main__.RuntimeTests.test_missing_session) ... ok
+test_missing_shared_value (__main__.RuntimeTests.test_missing_shared_value) ... ok
+test_nan_clock (__main__.RuntimeTests.test_nan_clock) ... ok
+test_no_coherent (__main__.RuntimeTests.test_no_coherent) ... ok
+test_no_snapshot (__main__.RuntimeTests.test_no_snapshot) ... ok
+test_not_run (__main__.RuntimeTests.test_not_run) ... ok
+test_odd_packet (__main__.RuntimeTests.test_odd_packet) ... ok
+test_other_exit_marker (__main__.RuntimeTests.test_other_exit_marker) ... ok
+test_quality (__main__.RuntimeTests.test_quality) ... ok
+test_wrong_heartbeat (__main__.RuntimeTests.test_wrong_heartbeat) ... ok
+test_wrong_session (__main__.RuntimeTests.test_wrong_session) ... ok
+test_wrong_timestamp (__main__.RuntimeTests.test_wrong_timestamp) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 2.373s
+
+OK

@@ -1,0 +1,37 @@
+/* Self-contained, scoped operations panel theme. V2 Three.js canvas is untouched. */
+.syo-root { --ink:#e4f3ed; --muted:#9fb8b1; --teal:#4fd8ab; --panel:#142a2c; --line:#294649; background:#0e2021; color:var(--ink); padding:clamp(12px,2vw,28px); border:1px solid #294649; border-radius:14px; font:14px/1.5 system-ui,sans-serif; max-width:100%; box-sizing:border-box; }
+.syo-root *, .syo-root *::before,.syo-root *::after { box-sizing:border-box; }
+.syo-header { display:flex; align-items:start; justify-content:space-between; gap:14px; flex-wrap:wrap; padding-bottom:12px; border-bottom:1px solid var(--line); }
+.syo-eyebrow { color:var(--teal); letter-spacing:.15em; margin:0 0 4px; font-size:11px; font-weight:700; }
+.syo-title { font-size:clamp(22px,3vw,32px); line-height:1.1; letter-spacing:-.03em; margin:0 0 7px; color:var(--ink); }
+.syo-subtitle,.syo-panel-sub,.syo-muted { margin:0; color:var(--muted); font-size:12px; }
+.syo-badge { padding:7px 12px; border:1px solid #5d7774; border-radius:999px; color:#d6e4dc; font-size:11px; font-weight:700; letter-spacing:.045em; white-space:normal; }
+.syo-badge[data-tone=good] { color:#9dfbd2; background:#153d33; border-color:#3d9e7d; }
+.syo-badge[data-tone=warn] { color:#ffe0a2; background:#523d19; border-color:#bf9748; }
+.syo-badge[data-tone=fixture] { color:#ffe19a; border-color:#b48f48; background:#533710; }
+.syo-notice { color:#dbefdf; font-size:13px; background:#1c3636; border-left:3px solid #5ebea1; border-radius:6px; padding:9px 13px; margin:14px 0; overflow-wrap:anywhere; }
+.syo-grid { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:12px; }
+.syo-panel { grid-column:span 4; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:15px; min-width:0; }
+.syo-panel h3 { font-size:15px; font-weight:650; margin:0 0 3px; color:#e5f8ef; }
+.syo-panel-sub { min-height:1.5em; margin-bottom:11px; }
+.syo-trends,.syo-events { grid-column:1/-1; }
+.syo-work,.syo-diagnostics,.syo-labels,.syo-shipments { grid-column:span 6; }
+.syo-pairs { margin:0; display:grid; grid-template-columns:minmax(0, 1fr) minmax(0,1fr); align-items:start; }
+.syo-pairs dt,.syo-pairs dd { margin:0; padding:6px 2px; border-top:1px solid var(--line); overflow-wrap:anywhere; }
+.syo-pairs dt { color:var(--muted); font-size:12px; }
+.syo-pairs dd { color:var(--ink); text-align:right; font-size:12px; font-weight:600; font-variant-numeric:tabular-nums; }
+.syo-trend-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(235px,1fr)); gap:10px; }
+.syo-chart { background:#102326; border:1px solid #30494a; padding:10px; border-radius:8px; min-width:0; }
+.syo-chart h4 { font-size:12px; margin:0 0 5px; font-weight:600; color:var(--ink); }
+.syo-chart svg { width:100%; height:auto; display:block; }
+.syo-chart-legend { display:flex; flex-wrap:wrap; gap:10px; font-size:11px; }
+.syo-table-wrap { overflow:auto; width:100%; max-height:305px; border-radius:6px; border:1px solid var(--line); }
+.syo-root table { margin:0; width:100%; border-collapse:collapse; text-align:left; font-size:12px; min-width:0; }
+.syo-root th,.syo-root td { padding:8px; border-bottom:1px solid var(--line); vertical-align:top; overflow-wrap:anywhere; max-width:300px; }
+.syo-root th { background:#213e3e; color:#cbe5dc; font-weight:650; position:sticky; top:0; }
+.syo-root td { color:var(--ink); }
+.syo-list { color:#ffd79b; font-size:12px; padding-left:20px; }
+.syo-root :focus-visible { outline:2px solid var(--teal); outline-offset:3px; }
+@media(max-width:1000px) { .syo-panel {grid-column:span 6;} .syo-trends,.syo-events {grid-column:1/-1;} }
+@media(max-width:680px) { .syo-grid {display:block;} .syo-panel {margin-bottom:12px;} .syo-trend-grid {grid-template-columns:1fr;} .syo-root {padding:12px;} .syo-table-wrap {max-height:220px;} }
+@media print { .syo-root,.syo-panel,.syo-chart {background:#fff;color:#111;border-color:#999;} .syo-root * {color:#111!important;} .syo-table-wrap {max-height:none;overflow:visible;} }

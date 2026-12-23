@@ -1,0 +1,84 @@
+[
+  {
+    "check": "Actual historical native snapshot classified stale",
+    "pass": true,
+    "detail": {
+      "code": "STALE",
+      "detail": "Native heartbeat expired. Controls are inhibited."
+    }
+  },
+  {
+    "check": "Stale startup guard reports historian not ready",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "Direct START request rejected and no mailbox emitted",
+    "pass": true,
+    "detail": {
+      "error": "PLC not connected"
+    }
+  },
+  {
+    "check": "Historical actual 620 fingerprints and preserved gap",
+    "pass": true,
+    "detail": "HASH_MATCH_WITH_GAPS"
+  },
+  {
+    "check": "Runtime selector returns exact run",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "Invalid run selector blocked",
+    "pass": true,
+    "detail": {
+      "error": "Invalid historical runtime selector"
+    }
+  },
+  {
+    "check": "Missing run not fabricated",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "Historical view displays four real charts",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "Actual run history links",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "Historical benchmark rendered from verified terminal samples",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "Evidence center fits mobile",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "Historical main UI shows stale and START disabled",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "Native health diagnostics shows stale code",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "Evidence Center link exists in main dashboard",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "Browser page errors absent",
+    "pass": true,
+    "detail": []
+  }
+]

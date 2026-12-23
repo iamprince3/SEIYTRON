@@ -1,0 +1,7 @@
+{
+  "native_compile_verified": true,
+  "manual_gui_verified": false,
+  "source_explorer_verified": true,
+  "source_count": 51,
+  "summary": "Final native project opened in CODESYS scripting session. The separate manual editor visual check could not be completed because the window was minimized; simultaneous independent native GUI and browser use is not verified. Final native RUN and browser same-runtime reconnection were independently verified."
+}

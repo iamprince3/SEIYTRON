@@ -1,0 +1,185 @@
+{
+  "scope": "Public-safe report-facing evidence, supplemental images, original numeric trace, curated case register and actual engineering diagrams. Report files delivered separately.",
+  "files": [
+    {
+      "path": "Diagrams/Native_Trace_Six_Channels.png",
+      "bytes": 157343,
+      "sha256": "33aa997f6e356da12cbd72c2443b71b527e1fcccbca74ac79b120b5efc02df44"
+    },
+    {
+      "path": "Diagrams/Process_Architecture.png",
+      "bytes": 74021,
+      "sha256": "d7ed51ee905326f37bc3479eebd4d4088e1d7d59fd72bf48076ec971356b2f57"
+    },
+    {
+      "path": "Diagrams/README.md",
+      "bytes": 507,
+      "sha256": "e259884e3db69c07456a5201ae93b4705404671dc7ac023511a36acaf944d6d3"
+    },
+    {
+      "path": "Diagrams/Volume_Transfer.png",
+      "bytes": 126726,
+      "sha256": "0b8d3019ebf8c6c03cffdb87923fed1c5fbad83b1d3359641081fca9406cb9c2"
+    },
+    {
+      "path": "Diagrams/architecture.png",
+      "bytes": 151795,
+      "sha256": "3dae1fe62566a80287a668e6b4a44850bfcfabfd59006a14ea04fe96c3577c22"
+    },
+    {
+      "path": "Diagrams/boundary.png",
+      "bytes": 129184,
+      "sha256": "076ad3990ca1e124e08d43971ea497200200967d7b499861b554664d088fd432"
+    },
+    {
+      "path": "Diagrams/candidate_outcomes.png",
+      "bytes": 106193,
+      "sha256": "bf3558555272f7eaa1822dfcb65ff7f6a8df0371f9271cc49b32c2f1f441dcb0"
+    },
+    {
+      "path": "Diagrams/model_energy.png",
+      "bytes": 89823,
+      "sha256": "a5e5081a346ea2c6b1d917b3063f9631412470e9508208c938f5145b18e0da6d"
+    },
+    {
+      "path": "Diagrams/pfd.png",
+      "bytes": 131285,
+      "sha256": "ac1fa72516f2b87aef888b4a03c0d41b7baa48248377d79380498902cc430ab0"
+    },
+    {
+      "path": "Diagrams/pid.png",
+      "bytes": 116080,
+      "sha256": "28b0d35fb469e537b1556ea03776885769be5f8cceed2fcf05b6adf284fffef9"
+    },
+    {
+      "path": "Diagrams/plan200.png",
+      "bytes": 119514,
+      "sha256": "aaf6480e11b15102601d5ccd2a7268fd9f50c2542756fc1954e46961e47bdded"
+    },
+    {
+      "path": "Diagrams/qa_hold.png",
+      "bytes": 138425,
+      "sha256": "56ee363f2cf7fcda7b678c3eadc8476486bb11f6280cf3a9c502c62c7e3ef391"
+    },
+    {
+      "path": "Diagrams/recipe_cycles.png",
+      "bytes": 103451,
+      "sha256": "03d9618f50394945e68bfd6635129acd907663c8f568337e3ebb59bf4dca1a20"
+    },
+    {
+      "path": "Diagrams/restore.png",
+      "bytes": 124349,
+      "sha256": "7bae260182c4172877195fffde4ad263a59987e34c5a83cdfe3b3ecef5feb413"
+    },
+    {
+      "path": "Diagrams/sequence.png",
+      "bytes": 140704,
+      "sha256": "c914df0a36d087716b984620eba8da55fc267c1d385588d9df9bd6b1c3e7a5d6"
+    },
+    {
+      "path": "Diagrams/telemetry.png",
+      "bytes": 130431,
+      "sha256": "26c8c5edc410aec60f668726cceeb8f627f4e574b61bc7f2a5c1664060f2a5b4"
+    },
+    {
+      "path": "Diagrams/volume_balance.png",
+      "bytes": 114251,
+      "sha256": "02a55993460690175d898be4fc5a779e1d23fd45c2492d6a23f37abe38ab4f9e"
+    },
+    {
+      "path": "Diagrams/workflow.png",
+      "bytes": 127828,
+      "sha256": "b4a3c5e047f45f898ae496d6dcffbbaa25178f0c0458df6f276c046f1d200d12"
+    },
+    {
+      "path": "Media/SEIYTRON_LinkedIn_Project_Carousel.pdf",
+      "bytes": 742878,
+      "sha256": "d8551cf0ffa03c592201527aa55a926febd4a0176ec11ea21d1dd2e6d75f0610"
+    },
+    {
+      "path": "Media/SEIYTRON_Project_Overview.png",
+      "bytes": 266211,
+      "sha256": "dca6b9e8be700d55caf34408a28c4caad8048e2d3c84f4c90abc9c2a0382fcdd"
+    },
+    {
+      "path": "Screenshots/17-E38_Process_State_50.png",
+      "bytes": 350491,
+      "sha256": "2eef2a9c99f34df983445bebe4e1a5e2d720aa7d832e287733f365fb2bcf6c5b"
+    },
+    {
+      "path": "Screenshots/18-E40_Process_State_90.png",
+      "bytes": 349936,
+      "sha256": "b446f4ac859df56ed11933cf89c19f867fd1cb6104ca6b53aaa4a5969d52c60a"
+    },
+    {
+      "path": "Screenshots/19-E28_Native_Plant_State_90.png",
+      "bytes": 194146,
+      "sha256": "48d3b69e0786956205e7e68d5d2e6813f1ad7261fd29cf53b60bc2d6d39a2b8e"
+    },
+    {
+      "path": "Screenshots/20-E56_V2_Actual_Detail.png",
+      "bytes": 420857,
+      "sha256": "a3b8ef382ac07a66b9a0e6ce9b3e550ed0d8f9a835d662664e8a40bc48bec78a"
+    },
+    {
+      "path": "Screenshots/21-E57_V2_Actual_Preview.png",
+      "bytes": 339203,
+      "sha256": "cc0f6e36e03d91318bbfd1d0e8a8628359001cb836418561845c9cabb5f3b418"
+    },
+    {
+      "path": "Screenshots/22-E43_Control_Mobile.png",
+      "bytes": 130579,
+      "sha256": "2993263aba26cf86da6f566561efaeafe9f50cc8b13caa3ab652a199acbb737c"
+    },
+    {
+      "path": "Screenshots/23-E41_Analytics_Mobile.png",
+      "bytes": 128593,
+      "sha256": "d8f514cc8b43cea388e34cb9b6d175618a0a576543d0cb1ae90dc121c0eddea2"
+    },
+    {
+      "path": "Screenshots/24-evidence-center-held-batch-excerpt.png",
+      "bytes": 63975,
+      "sha256": "04d5aa559e7497e843a0d10f2ce1c5e8001d5cc65ddf139267dc06f4b57a5da7"
+    },
+    {
+      "path": "Screenshots/25-confirmed-native-plan-lock.png",
+      "bytes": 231162,
+      "sha256": "126a5bb5ef5d5f1989b9c82524bd683b0d6e161658730134904985b10ce5b790"
+    },
+    {
+      "path": "Screenshots/ADDITIONAL_EVIDENCE.md",
+      "bytes": 710,
+      "sha256": "4102dc240d6407995fa199b201deaf094dc2abcc95916e20c6ccb1893d01b621"
+    },
+    {
+      "path": "Screenshots/SUPPLEMENT_MANIFEST.json",
+      "bytes": 8449,
+      "sha256": "6d6b0b8222fa9356ef756c68e357f9f5de4efa138037cdda2e4c2ab09cfb28f7"
+    },
+    {
+      "path": "Testing/Native_Trace/Measured_Recipe_Results.csv",
+      "bytes": 193,
+      "sha256": "75a053083deae6ecd2136f068260769e408e492b1b2ed01d5948f6e770d98c75"
+    },
+    {
+      "path": "Testing/Native_Trace/Native_Trace_Recording.csv",
+      "bytes": 17313,
+      "sha256": "eb84d79358e8dd10f95eece4120b7e15d7b28a11d2a47b5aac435640f23c9400"
+    },
+    {
+      "path": "Testing/README.md",
+      "bytes": 1448,
+      "sha256": "5ca3a424a55e569a30d83e0d7bfef0ea59bdcb85433194d39f2b5d90079679fd"
+    },
+    {
+      "path": "Testing/Screenshot_Inventory.json",
+      "bytes": 20852,
+      "sha256": "ad5f804a4fec74707f6614822d676015aa2bbe8ce6da7726fc98d9fbb21c009e"
+    },
+    {
+      "path": "Testing/Validation_Case_Register.json",
+      "bytes": 208542,
+      "sha256": "3399aa81978f5fafdc95c69f8e68e6a8f5c701256b93cdc7111dc435c0d166f3"
+    }
+  ]
+}

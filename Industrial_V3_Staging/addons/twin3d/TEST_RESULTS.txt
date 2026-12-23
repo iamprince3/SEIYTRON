@@ -1,0 +1,40 @@
+✔ actual Python tag_map.json matches JS source contract exactly (2.539474ms)
+✔ valid qualified tag envelope normalizes without substituting defaults (1.808634ms)
+✔ missing normalized tag, unknown extra keys, and numeric strings rejected (0.718657ms)
+✔ nonfinite values, negative amounts, booleans as numbers rejected (0.654645ms)
+✔ unknown runtime, wrong source, unknown state and missing runtime binding rejected (0.389707ms)
+✔ future, stale and non-GOOD observations rejected (0.26617ms)
+✔ recipe-relative readable level distinguished from nominal capacity (0.427975ms)
+✔ all five flow indications match native state plus permit, not arbitrary fill values (0.642308ms)
+✔ interlock/fault/recipe lock inhibit flow visualization conservatively (0.374905ms)
+✔ observed pose and markers depend solely on snapshot; pose remains finite (0.44449ms)
+✔ initial store does not invent observations, live state or warehouse (0.363528ms)
+✔ valid new snapshot changes view but does not authenticate origin (0.336927ms)
+✔ stale tick freezes last observed geometry and invalid data cannot replace it (4.21026ms)
+✔ duplicate heartbeat cannot heal invalidity or renew observation time (0.611211ms)
+✔ out-of-order heartbeat, timestamp, simulation clock and batch freeze (0.255645ms)
+✔ new fresh sample after gap is labelled gap, never claims continuous proof (0.293422ms)
+✔ ledger stock does not derive from fill count; requires explicit matching training report (0.545592ms)
+✔ wrong ledger runtime/recipe/batch or source rejected (0.261244ms)
+✔ inventory must conserve, release must match terminal snapshot (0.620054ms)
+✔ missing/stale ledger receipt and invalid digest fail closed (0.421224ms)
+✔ new batch or phase clears matching ledger; stale source cannot update ledger (0.395075ms)
+✔ ledger expires even if process bridge stays fresh (0.434795ms)
+✔ module mounts a bounded optional scene group while preserving existing scene (3.676526ms)
+✔ module binds P&ID station IDs and never changes host camera without explicit call (1.229992ms)
+✔ scene geometry responds to accepted frame and freezes exactly on stale (1.782134ms)
+✔ scene disposes only layer-owned resources and removes own group (1.565167ms)
+✔ warehouse markers remain absent until matching ledger and freeze when stale (0.584831ms)
+✔ pipe indications are muted on stale and source values stay frozen (0.493604ms)
+✔ resource inventory of the add-on is reported without host renderer (0.43181ms)
+ℹ {"ownedMeshes":135,"ownedGeometries":3,"ownedMaterials":22,"ownedTextures":0,"ownedLights":0,"ownedRenderers":0,"markerCount":36,"pipeSegments":17,"maxAgeMs":3000,"notes":"Actual GPU performance requires Windows V2 runtime profiling"}
+✔ release cannot display as current if terminal fault or recipe lock conflict observed (0.229736ms)
+✔ backward clock invalidates current freshness; new process sample expires old stock before tick (0.251388ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 209.810285
