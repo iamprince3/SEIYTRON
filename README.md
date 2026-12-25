@@ -40,6 +40,8 @@ The 528-case register aggregates recorded evidence categories and is not a claim
 ![Live analytics](Screenshots/02-hardened-analytics.png)
 
 ## Restore and run
+
+**[Verified restore guide and file checksums](RESTORE.md).** The exact final native project is independently verified in an access-restricted GitHub backup, not in this public clone. Public ST exports match the retained final local source byte-for-byte.
 This public-safe source staging does **not** include the opaque native binary pending ownership and hidden metadata review. Its verified native SHA-256 is `c6538091a267e68a86c2f716af3166869a01c6c79f6a63bfa458ec4e0f4cce82`. Obtain the authorized unchanged file from the retained private restore bundle, verify its hash, and place it in `Industrial_HMI_V3_Accuracy/SEIYTRON_Industrial_HMI_V3_Production_Final.project`. Structured Text exports cover 51 native source text files; a native ladder/visualization structure is not fully reconstructible from text alone. The native file is necessary for exact restoration.
 
 The reviewed original launcher expects the project root at `D:\Project\Seiytron`, and CODESYS at `D:\Project\CODESYS 3.5.22.50\CODESYS\Common\CODESYS.exe`. Use the licensed local installation and Python. Restore into a separate backup location first, never overwrite active data. When running at the expected root with an authorized native file, create an empty `Industrial_HMI_V3_Accuracy\ipc` directory and follow [HARDENED_GUIDE](Industrial_HMI_V3_Accuracy/HARDENED_GUIDE.md) to start only the local simulation. Nothing starts a batch automatically. Open `http://127.0.0.1:8771/` only on the local computer after the native run and fresh historian are confirmed. Shut down cooperatively; do not force-close the IDE.
@@ -60,4 +62,4 @@ The source archive intentionally omits operational SQLite ledgers, raw IPC snaps
 ## Limitations
 Software-only academic simulation, not a deployed industrial system, safety-rated controller, actual pharmaceutical manufacturing process, GMP validation or certified CAD model. No independent concurrent native GUI or authenticated external WebVisu/SCADA verification. Historical benchmarks are descriptive rather than predictive AI. Windows scheduling and future transport gaps cannot be guaranteed away; the evidence guard must continue to hold affected records.
 
-Three.js is included under its accompanying MIT license; the application code has no new license assigned in this staging package. CODESYS installation and runtime components are not redistributed.
+Original author-owned application software is provided under the [MIT License](LICENSE), subject to the [scope and third-party notices](LICENSE_SCOPE.md). Third-party Three.js retains its accompanying license; CODESYS installation and runtime components are not redistributed.

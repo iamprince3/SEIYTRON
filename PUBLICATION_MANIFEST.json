@@ -977,8 +977,8 @@
     },
     {
       "path": "README.md",
-      "size": 6428,
-      "sha256": "04d32da61b411b96eab20f2627ff8007daa58e1082181674ea31dfd78f8bac8b"
+      "size": 6764,
+      "sha256": "0ddc5443a91f513d977a77ae0476571c347ff31f8362cfe9c6892c9d996caa95"
     },
     {
       "path": "Screenshots/01-hardened-control-room.png",
@@ -1154,6 +1154,21 @@
       "path": "THIRD_PARTY_NOTICES.md",
       "size": 650,
       "sha256": "ad0e59c360aae81ee8ed5b9fdd036ac5e338c1dff961f8f0098eee927857f14a"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1069,
+      "sha256": "59a846105387965e76e844ac5aff0b370b7e7daa8fc283507cb5d437953fc25f"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "size": 1245,
+      "sha256": "f83fdcf9f19c65375ad653e79353e0e01ccf8ae38f791da3a9b835b6746d9d28"
+    },
+    {
+      "path": "RESTORE.md",
+      "size": 3631,
+      "sha256": "f8506b2a86345b8ac16afedfc529389ba056ae01aaeeefd5352f311ef4a25151"
     }
   ],
   "manifest_self_excluded": true
