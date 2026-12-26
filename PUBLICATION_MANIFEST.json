@@ -977,8 +977,8 @@
     },
     {
       "path": "README.md",
-      "size": 6764,
-      "sha256": "0ddc5443a91f513d977a77ae0476571c347ff31f8362cfe9c6892c9d996caa95"
+      "size": 6850,
+      "sha256": "29934cf054e4cc275e637d5b118c9976e2f0813a9a0997042e347c39647fd127"
     },
     {
       "path": "Screenshots/01-hardened-control-room.png",
@@ -1112,8 +1112,8 @@
     },
     {
       "path": "Screenshots/README.md",
-      "size": 524,
-      "sha256": "65d4c4796a305ea9faf205afe69bcaa3408c33f0db409b40474f551deaab7caa"
+      "size": 803,
+      "sha256": "f2a71b8ad8f70cdc1694ae15a4aaf2106765de1e8b720481780816f23f8f4fbc"
     },
     {
       "path": "Screenshots/SUPPLEMENT_MANIFEST.json",
@@ -1169,6 +1169,36 @@
       "path": "RESTORE.md",
       "size": 3631,
       "sha256": "f8506b2a86345b8ac16afedfc529389ba056ae01aaeeefd5352f311ef4a25151"
+    },
+    {
+      "path": "Screenshots/Historical_Live3D/Live3D_Actual_Running.png",
+      "size": 266310,
+      "sha256": "9b35fcfc6aeea8fda96f973471add16954a3bfc66c9165c3d3eb137b2aac53ab"
+    },
+    {
+      "path": "Screenshots/Historical_Live3D/Live3D_Actual_Stopped.png",
+      "size": 266811,
+      "sha256": "8513dbf586cf22a5e67699664d32f247c5c07190596d339da155da4e44c41f51"
+    },
+    {
+      "path": "Screenshots/Historical_Live3D/Live3D_Actual_Top.png",
+      "size": 170315,
+      "sha256": "3d786659351b018c14d5e803ca644e7dcba55a7f1ec9eda659a1b204f31154d4"
+    },
+    {
+      "path": "Screenshots/Historical_Live3D/Live3D_Disconnected_Evidence.png",
+      "size": 222668,
+      "sha256": "435479918c0b152ab3d5406b28a92879fbc80e58aa0efb16477ee6fee2b2bcb7"
+    },
+    {
+      "path": "Screenshots/Historical_Live3D/README.md",
+      "size": 1270,
+      "sha256": "a4ecaff214c0f595d2a53dae1aaa2e74744b24d93f623d590183c75fa7c6394d"
+    },
+    {
+      "path": "Screenshots/Historical_Live3D/SHA256_MANIFEST.json",
+      "size": 1695,
+      "sha256": "0697e1387034c2d62e904d1f4a08b3935316a89264a3164c75f34f6e37a1ae66"
     }
   ],
   "manifest_self_excluded": true

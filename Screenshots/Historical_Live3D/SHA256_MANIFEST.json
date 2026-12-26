@@ -1,0 +1,49 @@
+{
+  "scope": "Original local Live3D browser evidence, distinct historical release",
+  "files": [
+    {
+      "file": "Live3D_Actual_Running.png",
+      "source": "Live3D_Actual_Running.png",
+      "sha256": "9b35fcfc6aeea8fda96f973471add16954a3bfc66c9165c3d3eb137b2aac53ab",
+      "bytes": 266310,
+      "resolution": [
+        1440,
+        1024
+      ],
+      "description": "Earlier browser model after accepted START, with simulator LIVE status and displayed virtual process."
+    },
+    {
+      "file": "Live3D_Actual_Stopped.png",
+      "source": "Live3D_Actual_Stopped.png",
+      "sha256": "8513dbf586cf22a5e67699664d32f247c5c07190596d339da155da4e44c41f51",
+      "bytes": 266811,
+      "resolution": [
+        1440,
+        1024
+      ],
+      "description": "Earlier browser STOP observation; native simulator connection indicated by the browser, no physical device."
+    },
+    {
+      "file": "Live3D_Actual_Top.png",
+      "source": "Live3D_Actual_Top.png",
+      "sha256": "3d786659351b018c14d5e803ca644e7dcba55a7f1ec9eda659a1b204f31154d4",
+      "bytes": 170315,
+      "resolution": [
+        1440,
+        1024
+      ],
+      "description": "Earlier browser top-down process-floor view of the same conceptual virtual plant."
+    },
+    {
+      "file": "Live3D_Disconnected_Evidence.png",
+      "source": "Live3D_Disconnected_Evidence.png",
+      "sha256": "435479918c0b152ab3d5406b28a92879fbc80e58aa0efb16477ee6fee2b2bcb7",
+      "bytes": 222668,
+      "resolution": [
+        1440,
+        1024
+      ],
+      "description": "Earlier browser disconnected/stale view; connection warning and inhibited controls shown."
+    }
+  ]
+}

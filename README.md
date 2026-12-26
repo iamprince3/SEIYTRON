@@ -51,7 +51,7 @@ The source archive intentionally omits operational SQLite ledgers, raw IPC snaps
 ## Evidence and documentation
 - [Hardened runtime validation](Industrial_HMI_V3_Accuracy/Hardened_Validation.md)
 - [Native source manifest](Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/source_manifest.json)
-- [Genuine screenshots](Screenshots/) — 25 captured or redacted browser images, with earlier-version screenshots labeled.
+- [Genuine screenshots](Screenshots/) — 29 captured or redacted browser images, including [four earlier Live3D browser captures](Screenshots/Historical_Live3D/README.md); no native CODESYS GUI capture claim.
 - [Engineering diagrams](Diagrams/README.md) — process flow, architecture, control, telemetry, sequence, and mass/energy evidence.
 - [Testing index and validation register](Testing/README.md) — actual recorded 528-case register and native trace CSVs.
 - [Project overview/carousel](Media/SEIYTRON_LinkedIn_Project_Carousel.pdf) — visually reviewed portfolio presentation.
