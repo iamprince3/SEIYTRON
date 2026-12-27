@@ -63,3 +63,9 @@ The source archive intentionally omits operational SQLite ledgers, raw IPC snaps
 Software-only academic simulation, not a deployed industrial system, safety-rated controller, actual pharmaceutical manufacturing process, GMP validation or certified CAD model. No independent concurrent native GUI or authenticated external WebVisu/SCADA verification. Historical benchmarks are descriptive rather than predictive AI. Windows scheduling and future transport gaps cannot be guaranteed away; the evidence guard must continue to hold affected records.
 
 Original author-owned application software is provided under the [MIT License](LICENSE), subject to the [scope and third-party notices](LICENSE_SCOPE.md). Third-party Three.js retains its accompanying license; CODESYS installation and runtime components are not redistributed.
+
+## Technical report and new-PC SOP (v1.0)
+
+[Technical report & SOP (PDF)](Documentation/SOP_v1.0/SEIYTRON_Technical_Report_and_SOP_v1.0.pdf) · [GitHub-readable SOP and Mermaid flowchart](Documentation/SOP_v1.0/SEIYTRON_Technical_Report_and_SOP_v1.0.md) · [Supplement SHA-256 checksums](Documentation/SOP_v1.0/SHA256SUMS.txt).
+
+The revised documentation uses recorded repository evidence, distinguishes historical and native/browser simulation results, and does not claim a fresh runtime or physical deployment. Existing engineering reports and restore artifacts remain unchanged.

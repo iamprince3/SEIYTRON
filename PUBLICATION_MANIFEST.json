@@ -6,6 +6,26 @@
       "sha256": "5ed773926281c5e9e5cbc43e5893aead8fa7379832e0c9d59461c8131d204b24"
     },
     {
+      "path": "Diagrams/Native_Trace_Six_Channels.png",
+      "size": 157343,
+      "sha256": "33aa997f6e356da12cbd72c2443b71b527e1fcccbca74ac79b120b5efc02df44"
+    },
+    {
+      "path": "Diagrams/Process_Architecture.png",
+      "size": 74021,
+      "sha256": "d7ed51ee905326f37bc3479eebd4d4088e1d7d59fd72bf48076ec971356b2f57"
+    },
+    {
+      "path": "Diagrams/README.md",
+      "size": 507,
+      "sha256": "e259884e3db69c07456a5201ae93b4705404671dc7ac023511a36acaf944d6d3"
+    },
+    {
+      "path": "Diagrams/Volume_Transfer.png",
+      "size": 126726,
+      "sha256": "0b8d3019ebf8c6c03cffdb87923fed1c5fbad83b1d3359641081fca9406cb9c2"
+    },
+    {
       "path": "Diagrams/architecture.png",
       "size": 151795,
       "sha256": "3dae1fe62566a80287a668e6b4a44850bfcfabfd59006a14ea04fe96c3577c22"
@@ -26,11 +46,6 @@
       "sha256": "a5e5081a346ea2c6b1d917b3063f9631412470e9508208c938f5145b18e0da6d"
     },
     {
-      "path": "Diagrams/Native_Trace_Six_Channels.png",
-      "size": 157343,
-      "sha256": "33aa997f6e356da12cbd72c2443b71b527e1fcccbca74ac79b120b5efc02df44"
-    },
-    {
       "path": "Diagrams/pfd.png",
       "size": 131285,
       "sha256": "ac1fa72516f2b87aef888b4a03c0d41b7baa48248377d79380498902cc430ab0"
@@ -46,19 +61,9 @@
       "sha256": "aaf6480e11b15102601d5ccd2a7268fd9f50c2542756fc1954e46961e47bdded"
     },
     {
-      "path": "Diagrams/Process_Architecture.png",
-      "size": 74021,
-      "sha256": "d7ed51ee905326f37bc3479eebd4d4088e1d7d59fd72bf48076ec971356b2f57"
-    },
-    {
       "path": "Diagrams/qa_hold.png",
       "size": 138425,
       "sha256": "56ee363f2cf7fcda7b678c3eadc8476486bb11f6280cf3a9c502c62c7e3ef391"
-    },
-    {
-      "path": "Diagrams/README.md",
-      "size": 507,
-      "sha256": "e259884e3db69c07456a5201ae93b4705404671dc7ac023511a36acaf944d6d3"
     },
     {
       "path": "Diagrams/recipe_cycles.png",
@@ -86,11 +91,6 @@
       "sha256": "02a55993460690175d898be4fc5a779e1d23fd45c2492d6a23f37abe38ab4f9e"
     },
     {
-      "path": "Diagrams/Volume_Transfer.png",
-      "size": 126726,
-      "sha256": "0b8d3019ebf8c6c03cffdb87923fed1c5fbad83b1d3359641081fca9406cb9c2"
-    },
-    {
       "path": "Diagrams/workflow.png",
       "size": 127828,
       "sha256": "b4a3c5e047f45f898ae496d6dcffbbaa25178f0c0458df6f276c046f1d200d12"
@@ -114,6 +114,21 @@
       "path": "Documentation/SEIYTRON_Industrial_Technical_Report.pdf",
       "size": 9845629,
       "sha256": "154f80e4ea459ec10f3a04f92e3d67683fd1da33e977ec8319572f71c5a97fe8"
+    },
+    {
+      "path": "Documentation/SOP_v1.0/SEIYTRON_Technical_Report_and_SOP_v1.0.md",
+      "size": 19751,
+      "sha256": "0403a55b326b78d1dad64873b7bb6bba17f6edeb077f133dfed8f0f4d302b373"
+    },
+    {
+      "path": "Documentation/SOP_v1.0/SEIYTRON_Technical_Report_and_SOP_v1.0.pdf",
+      "size": 6254765,
+      "sha256": "fbc88c2b9d0685560b3ac56d4c042d92d0c551602ffbe05933afd4a182ca72d2"
+    },
+    {
+      "path": "Documentation/SOP_v1.0/SHA256SUMS.txt",
+      "size": 217,
+      "sha256": "da9154e1358c10f476df0159360b1be394bb7971087fbc55cb191cd143c1ef0c"
     },
     {
       "path": "Industrial_HMI_V3_Accuracy/Attach_To_Already_Running_PLC.py",
@@ -141,29 +156,9 @@
       "sha256": "b652e4f82a384d77bcbde438cdd942ce369e1d72b9ea5e84cf217e4b4386b99e"
     },
     {
-      "path": "Industrial_HMI_V3_Accuracy/historian_analysis.py",
-      "size": 20080,
-      "sha256": "e749d18c2f951941574b28b67fa5aef8d3c4a278a02e37db2ce42bb7821361a4"
-    },
-    {
-      "path": "Industrial_HMI_V3_Accuracy/managed_observer_reliability.py",
-      "size": 900,
-      "sha256": "e2a3293707679ecbd76d3d273cfdb1bf3bc01eaa904c4beda669c004e1855c55"
-    },
-    {
       "path": "Industrial_HMI_V3_Accuracy/Native_GUI_Verification.json",
       "size": 459,
       "sha256": "43614f8a5d11031975356746bfdc66eebe8e6a7ddd9b64e2ee9444452f8a7451"
-    },
-    {
-      "path": "Industrial_HMI_V3_Accuracy/native_snapshot_reader.py",
-      "size": 1856,
-      "sha256": "831abb335086a67cc4636dd10aeef65b9314a330f7bc8353fb8cb4b2725b5386"
-    },
-    {
-      "path": "Industrial_HMI_V3_Accuracy/observer_runner_reliability.py",
-      "size": 5846,
-      "sha256": "384bb35943dc82dc1a7516e3b6be0b1297288b4b542307628dd666321a36f417"
     },
     {
       "path": "Industrial_HMI_V3_Accuracy/OPEN_EVIDENCE_CENTER.cmd",
@@ -181,11 +176,6 @@
       "sha256": "6fac9c401d33dfbe9c858f2700d7031f2529eae22864b9ffa85f83f1a207e6af"
     },
     {
-      "path": "Industrial_HMI_V3_Accuracy/Packed_Observation_Offline_Tests.txt",
-      "size": 1292,
-      "sha256": "45294df900ce58eedee08b3266526533a3806ff1e0295977fa7d35258ab2b594"
-    },
-    {
       "path": "Industrial_HMI_V3_Accuracy/PLC_Bridge_Hardened.py",
       "size": 15599,
       "sha256": "5719a3fe1875614c7575a92693e2aaeae7eb346ac1edcec89fc955a1438d6d8b"
@@ -196,19 +186,14 @@
       "sha256": "10a78bc93892be187c8889887bbba88eede3dcc7f7c78f4705acdfee483c9ff9"
     },
     {
-      "path": "Industrial_HMI_V3_Accuracy/production_planning.py",
-      "size": 16102,
-      "sha256": "99a8fcb5b2cabc7f9a1d08611f05bd564e10d20a0c864563cc3c21f7f7d67383"
-    },
-    {
-      "path": "Industrial_HMI_V3_Accuracy/production_service.py",
-      "size": 12321,
-      "sha256": "dcdc49c4bdf521b3cb250d51659e63053907c42e17adf8bc47d71016119d9a0c"
-    },
-    {
       "path": "Industrial_HMI_V3_Accuracy/PRODUCTION_VALIDATION.md",
       "size": 9479,
       "sha256": "875896cfdff91b71db19cf3dfb4057b9bc80353000eed3fd6f6b9291ccd445ce"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/Packed_Observation_Offline_Tests.txt",
+      "size": 1292,
+      "sha256": "45294df900ce58eedee08b3266526533a3806ff1e0295977fa7d35258ab2b594"
     },
     {
       "path": "Industrial_HMI_V3_Accuracy/Reliability_Hardening_Evidence/Existing_Regression_Transcript.txt",
@@ -231,19 +216,14 @@
       "sha256": "ebbf338ad3f73efe5356ec4d3bde4b7ef6b214a3383e138049e4a3877efdac9d"
     },
     {
-      "path": "Industrial_HMI_V3_Accuracy/runtime_health.py",
-      "size": 4136,
-      "sha256": "a80111118b2c1ce11efe4dadd159a72fc30f8e5b1d6c69d327c932c022ef1dd9"
-    },
-    {
       "path": "Industrial_HMI_V3_Accuracy/SEIYTRON_Source_Explorer.html",
       "size": 68374,
       "sha256": "1472bef71b4065ba29e85d30d6438d9160c55acaabe37b7986c684f6edf23538"
     },
     {
-      "path": "Industrial_HMI_V3_Accuracy/server_hardened.py",
-      "size": 12468,
-      "sha256": "aa4d1c68e8cfa24f2ba7265369dd059250a57abec09f6fc1d4433e042c5c5ed3"
+      "path": "Industrial_HMI_V3_Accuracy/START_SEIYTRON_HARDENED.cmd",
+      "size": 83,
+      "sha256": "b61190c3f7a02b7a5c35b85e94f1b7043906d205d5e6603f9f572bd7976c3d00"
     },
     {
       "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/E_BatchState.declaration.st",
@@ -481,11 +461,6 @@
       "sha256": "1bab5049f960e6991aade791260a5674e39246f10b221944d2633ab532581d7b"
     },
     {
-      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/source_manifest.json",
-      "size": 5003,
-      "sha256": "03ef8fed6b311377847751163a06730e1a864c17b57ba7b1c970d51e10857154"
-    },
-    {
       "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/ST_BatchRecipe.declaration.st",
       "size": 217,
       "sha256": "998eff5a95c40270e31b8bf095501b6041533baf0011dccf821f3f9eb02faa27"
@@ -506,14 +481,59 @@
       "sha256": "9cf470c508232ffc5809e7e1820c991b0e735f232fd253dfdb9bd153daa9018b"
     },
     {
+      "path": "Industrial_HMI_V3_Accuracy/Source_Code_Production_Final/source_manifest.json",
+      "size": 5003,
+      "sha256": "03ef8fed6b311377847751163a06730e1a864c17b57ba7b1c970d51e10857154"
+    },
+    {
       "path": "Industrial_HMI_V3_Accuracy/Start_Hardened.ps1",
       "size": 5945,
       "sha256": "50149821522e92295596380163fb609b69d35ab356f43f87ecf9af74372f6a31"
     },
     {
-      "path": "Industrial_HMI_V3_Accuracy/START_SEIYTRON_HARDENED.cmd",
-      "size": 83,
-      "sha256": "b61190c3f7a02b7a5c35b85e94f1b7043906d205d5e6603f9f572bd7976c3d00"
+      "path": "Industrial_HMI_V3_Accuracy/VIEW_SOURCE.cmd",
+      "size": 57,
+      "sha256": "c5c6747c58c72a1fb918d61d6491b43211173aebea23b17e8df35a3e2e6c2dc6"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/historian_analysis.py",
+      "size": 20080,
+      "sha256": "e749d18c2f951941574b28b67fa5aef8d3c4a278a02e37db2ce42bb7821361a4"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/managed_observer_reliability.py",
+      "size": 900,
+      "sha256": "e2a3293707679ecbd76d3d273cfdb1bf3bc01eaa904c4beda669c004e1855c55"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/native_snapshot_reader.py",
+      "size": 1856,
+      "sha256": "831abb335086a67cc4636dd10aeef65b9314a330f7bc8353fb8cb4b2725b5386"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/observer_runner_reliability.py",
+      "size": 5846,
+      "sha256": "384bb35943dc82dc1a7516e3b6be0b1297288b4b542307628dd666321a36f417"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/production_planning.py",
+      "size": 16102,
+      "sha256": "99a8fcb5b2cabc7f9a1d08611f05bd564e10d20a0c864563cc3c21f7f7d67383"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/production_service.py",
+      "size": 12321,
+      "sha256": "dcdc49c4bdf521b3cb250d51659e63053907c42e17adf8bc47d71016119d9a0c"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/runtime_health.py",
+      "size": 4136,
+      "sha256": "a80111118b2c1ce11efe4dadd159a72fc30f8e5b1d6c69d327c932c022ef1dd9"
+    },
+    {
+      "path": "Industrial_HMI_V3_Accuracy/server_hardened.py",
+      "size": 12468,
+      "sha256": "aa4d1c68e8cfa24f2ba7265369dd059250a57abec09f6fc1d4433e042c5c5ed3"
     },
     {
       "path": "Industrial_HMI_V3_Accuracy/test_native_atomic_retry.py",
@@ -549,11 +569,6 @@
       "path": "Industrial_HMI_V3_Accuracy/test_transport_reliability.py",
       "size": 3714,
       "sha256": "d7179972d6515856dc6a387f486d4fec893d952577cbdf0f5d30ee09de36d8bc"
-    },
-    {
-      "path": "Industrial_HMI_V3_Accuracy/VIEW_SOURCE.cmd",
-      "size": 57,
-      "sha256": "c5c6747c58c72a1fb918d61d6491b43211173aebea23b17e8df35a3e2e6c2dc6"
     },
     {
       "path": "Industrial_HMI_V3_Accuracy/web/operator-ui.js",
@@ -631,19 +646,39 @@
       "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
     },
     {
-      "path": "Industrial_V3_Staging/addons/analytics/__init__.py",
-      "size": 69,
-      "sha256": "bbaf6b9c5f13fe3514fd1d3ff12e22e0708fc2191693edaba5209238eca09901"
+      "path": "Industrial_V3_Staging/COMBINED_TEST_RESULTS.txt",
+      "size": 20979,
+      "sha256": "a1d1dd4302c649de1697a2ee4988a6ccf47b3da1d4f094f6a97f827cef283641"
     },
     {
-      "path": "Industrial_V3_Staging/addons/analytics/analytics.py",
-      "size": 26292,
-      "sha256": "0fdb0ec88c99cae88b55ac82fc295629aa50803e420ffd48e10e1fba072255d9"
+      "path": "Industrial_V3_Staging/COMBINED_TEST_SUMMARY.json",
+      "size": 1133,
+      "sha256": "1288607070b87a1762990fdf444b5c32e322bc65771737584254ddfc6cdc74bc"
     },
     {
-      "path": "Industrial_V3_Staging/addons/analytics/model_readiness.py",
-      "size": 3184,
-      "sha256": "0d326bf1b26d16d85d7f88186f4fdf74037d6cd53d0edbbf16b1388408a14d17"
+      "path": "Industrial_V3_Staging/FINAL_INTEGRATION_COMMANDS.md",
+      "size": 6527,
+      "sha256": "98bff72c658096e15e473a2510d6cebecdbf782d48ef0919ef5422b510d2c9f1"
+    },
+    {
+      "path": "Industrial_V3_Staging/INTEGRATION_README.md",
+      "size": 7785,
+      "sha256": "326f6c896407856430ca6980d453ab8a8e133d1e84f9e97ce8909fdd51d96f25"
+    },
+    {
+      "path": "Industrial_V3_Staging/README.md",
+      "size": 5791,
+      "sha256": "0a84a002a34ec88905c0a286652abd49c1d29256f16201a6c4c4b0fcfd7fd2e7"
+    },
+    {
+      "path": "Industrial_V3_Staging/RUN_OFFLINE_CHECKS.py",
+      "size": 2498,
+      "sha256": "f5e78a59a37b4045888c4d54cdc6069392bed47005771b78951679ff74fc15f7"
+    },
+    {
+      "path": "Industrial_V3_Staging/TEST_RESULTS.txt",
+      "size": 2983,
+      "sha256": "73c7a7e934a844868cf5ad5290b5e2fbff5fe59a58c7954671178972d21d7294"
     },
     {
       "path": "Industrial_V3_Staging/addons/analytics/README.md",
@@ -661,6 +696,21 @@
       "sha256": "5db04c07f724d646925b44c9513cd9b50744fd926ab4e45605ada1dacf0a07ec"
     },
     {
+      "path": "Industrial_V3_Staging/addons/analytics/__init__.py",
+      "size": 69,
+      "sha256": "bbaf6b9c5f13fe3514fd1d3ff12e22e0708fc2191693edaba5209238eca09901"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/analytics/analytics.py",
+      "size": 26292,
+      "sha256": "0fdb0ec88c99cae88b55ac82fc295629aa50803e420ffd48e10e1fba072255d9"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/analytics/model_readiness.py",
+      "size": 3184,
+      "sha256": "0d326bf1b26d16d85d7f88186f4fdf74037d6cd53d0edbbf16b1388408a14d17"
+    },
+    {
       "path": "Industrial_V3_Staging/addons/analytics/tests/test_analytics.py",
       "size": 13960,
       "sha256": "11456fbef47832db19d0f24a4daf6122ac26219fb8b497495ff8510215b869c5"
@@ -669,6 +719,11 @@
       "path": "Industrial_V3_Staging/addons/analytics/tests/test_model_readiness.py",
       "size": 2168,
       "sha256": "00bb05a52c23b8bcfe8f26bd4c748fc5e5debc904944983f58396e0bf2c7a353"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/io_gateway/README.md",
+      "size": 1827,
+      "sha256": "b9ca338ae573b6d3440305210fbf468f731377fd484362e9da6e36e3079ff8eb"
     },
     {
       "path": "Industrial_V3_Staging/addons/io_gateway/__init__.py",
@@ -681,14 +736,19 @@
       "sha256": "2c3ec0aaf5b0c0483b05d4090b724499fe05792cf4fa5d58232297e7641c7308"
     },
     {
-      "path": "Industrial_V3_Staging/addons/io_gateway/README.md",
-      "size": 1827,
-      "sha256": "b9ca338ae573b6d3440305210fbf468f731377fd484362e9da6e36e3079ff8eb"
-    },
-    {
       "path": "Industrial_V3_Staging/addons/io_gateway/telemetry.py",
       "size": 6753,
       "sha256": "98bfe3a3c35bf6418b8aa7ecc18281e56679d20ea6fcc226f990a25f7cf089a0"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/mes/README.md",
+      "size": 6415,
+      "sha256": "ad65478113a9a7fef5e35215363fb4d5865331d94d56b25b541df653e8e3eb0a"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/mes/TEST_RESULTS.txt",
+      "size": 3097,
+      "sha256": "c7a45bbcefa225590afc6b773ad76067ed9e5d287c0c649df0826d8d848b9a59"
     },
     {
       "path": "Industrial_V3_Staging/addons/mes/__init__.py",
@@ -704,16 +764,6 @@
       "path": "Industrial_V3_Staging/addons/mes/mes.py",
       "size": 24900,
       "sha256": "a3a2d6bfbb17871751d3768cab4550d640ce833b407923aace612bb9997149b0"
-    },
-    {
-      "path": "Industrial_V3_Staging/addons/mes/README.md",
-      "size": 6415,
-      "sha256": "ad65478113a9a7fef5e35215363fb4d5865331d94d56b25b541df653e8e3eb0a"
-    },
-    {
-      "path": "Industrial_V3_Staging/addons/mes/TEST_RESULTS.txt",
-      "size": 3097,
-      "sha256": "c7a45bbcefa225590afc6b773ad76067ed9e5d287c0c649df0826d8d848b9a59"
     },
     {
       "path": "Industrial_V3_Staging/addons/mes/tests/test_entrypoint.py",
@@ -751,6 +801,11 @@
       "sha256": "48d1940aa8ce7e9478de5ba240f14421f112bbee26dd4a8011aff546d5b8ea3f"
     },
     {
+      "path": "Industrial_V3_Staging/addons/reporting/README.md",
+      "size": 800,
+      "sha256": "dc06bf695824a7e7f4b1b260d5772cfdf145a8435193e51138f275114b16a37d"
+    },
+    {
       "path": "Industrial_V3_Staging/addons/reporting/__init__.py",
       "size": 59,
       "sha256": "befba37c37a893c1f49257de6fb18819e1ae24d6489214516801e9cf83b6dac8"
@@ -761,24 +816,9 @@
       "sha256": "30d600873474ce315b00abbef5bfb302b32d6ef01c78761b5c600b46894b5286"
     },
     {
-      "path": "Industrial_V3_Staging/addons/reporting/README.md",
-      "size": 800,
-      "sha256": "dc06bf695824a7e7f4b1b260d5772cfdf145a8435193e51138f275114b16a37d"
-    },
-    {
-      "path": "Industrial_V3_Staging/addons/twin3d/factory-layer.mjs",
-      "size": 14982,
-      "sha256": "2366144aa0bce88bd0ead843437aae50afb8baf9c439579368f2340eaa774273"
-    },
-    {
       "path": "Industrial_V3_Staging/addons/twin3d/README.md",
       "size": 10290,
       "sha256": "43b790e6a06c3c92352ef9c98778a84d83ac3cbbb210d0fc6536b7c3c67b74e9"
-    },
-    {
-      "path": "Industrial_V3_Staging/addons/twin3d/telemetry.mjs",
-      "size": 11452,
-      "sha256": "20b6f6e8b74e6573a68d135c02a998de87c085770a1353486847ea1bb529c85e"
     },
     {
       "path": "Industrial_V3_Staging/addons/twin3d/TEST_RESULTS.txt",
@@ -786,9 +826,29 @@
       "sha256": "5caa2d502246b1d211841e2152f941f94219d06443ac8d99cbab4288198b72ec"
     },
     {
+      "path": "Industrial_V3_Staging/addons/twin3d/factory-layer.mjs",
+      "size": 14982,
+      "sha256": "2366144aa0bce88bd0ead843437aae50afb8baf9c439579368f2340eaa774273"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/twin3d/telemetry.mjs",
+      "size": 11452,
+      "sha256": "20b6f6e8b74e6573a68d135c02a998de87c085770a1353486847ea1bb529c85e"
+    },
+    {
       "path": "Industrial_V3_Staging/addons/twin3d/twin3d.test.mjs",
       "size": 15566,
       "sha256": "7839b1f1c6bf7749a800458df8db848b0c7e687754c6892eb69ef4d5000dbfdd"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/README.md",
+      "size": 5650,
+      "sha256": "41ce240b53a9202387e052bc01e83cb5e8493a19275f2cb3bd84334019436742"
+    },
+    {
+      "path": "Industrial_V3_Staging/addons/ui/TEST_RESULTS.txt",
+      "size": 2046,
+      "sha256": "fd443d0ca561f5b2ecd9f948fde0fe720d37d16caaced407b532854d7f32a771"
     },
     {
       "path": "Industrial_V3_Staging/addons/ui/build_fixture.py",
@@ -821,16 +881,6 @@
       "sha256": "ecc6a264432f9f200d9769fbe1ea7a1ea871e2d05c67b9a10f9c0aa7bde08594"
     },
     {
-      "path": "Industrial_V3_Staging/addons/ui/README.md",
-      "size": 5650,
-      "sha256": "41ce240b53a9202387e052bc01e83cb5e8493a19275f2cb3bd84334019436742"
-    },
-    {
-      "path": "Industrial_V3_Staging/addons/ui/TEST_RESULTS.txt",
-      "size": 2046,
-      "sha256": "fd443d0ca561f5b2ecd9f948fde0fe720d37d16caaced407b532854d7f32a771"
-    },
-    {
       "path": "Industrial_V3_Staging/addons/ui/tests/dashboard.test.js",
       "size": 9414,
       "sha256": "21e319af28d37ca7fc366b23467726585121787f88c331795294249bee5999ec"
@@ -851,29 +901,9 @@
       "sha256": "546c95297443a6b65dc929f38bd11c3955e1d3ddd32ff7bca5e561e86499e98f"
     },
     {
-      "path": "Industrial_V3_Staging/COMBINED_TEST_RESULTS.txt",
-      "size": 20979,
-      "sha256": "a1d1dd4302c649de1697a2ee4988a6ccf47b3da1d4f094f6a97f827cef283641"
-    },
-    {
-      "path": "Industrial_V3_Staging/COMBINED_TEST_SUMMARY.json",
-      "size": 1133,
-      "sha256": "1288607070b87a1762990fdf444b5c32e322bc65771737584254ddfc6cdc74bc"
-    },
-    {
-      "path": "Industrial_V3_Staging/FINAL_INTEGRATION_COMMANDS.md",
-      "size": 6527,
-      "sha256": "98bff72c658096e15e473a2510d6cebecdbf782d48ef0919ef5422b510d2c9f1"
-    },
-    {
       "path": "Industrial_V3_Staging/integration_preflight.py",
       "size": 7879,
       "sha256": "8d9be1c7d4c24d4d9d86e59467dc0b6df51bf9728d8d0ca4c07d7cdf1c6ae253"
-    },
-    {
-      "path": "Industrial_V3_Staging/INTEGRATION_README.md",
-      "size": 7785,
-      "sha256": "326f6c896407856430ca6980d453ab8a8e133d1e84f9e97ce8909fdd51d96f25"
     },
     {
       "path": "Industrial_V3_Staging/live_acceptance.py",
@@ -891,11 +921,6 @@
       "sha256": "f9b63f87604e44f3be18a3f1a2371a202ef547af3c97055defd39e4bd72b2eaa"
     },
     {
-      "path": "Industrial_V3_Staging/README.md",
-      "size": 5791,
-      "sha256": "0a84a002a34ec88905c0a286652abd49c1d29256f16201a6c4c4b0fcfd7fd2e7"
-    },
-    {
       "path": "Industrial_V3_Staging/reference/Native_Operational_Trace.csv",
       "size": 9058,
       "sha256": "757876efec3965af0b6738454c9f08556a884fdad2809ca92ac270345e90ca75"
@@ -906,19 +931,9 @@
       "sha256": "5e139bf8191ba632abb8d9a0c66c99d97259d0af300d6f6e88fdba54a45de1fd"
     },
     {
-      "path": "Industrial_V3_Staging/RUN_OFFLINE_CHECKS.py",
-      "size": 2498,
-      "sha256": "f5e78a59a37b4045888c4d54cdc6069392bed47005771b78951679ff74fc15f7"
-    },
-    {
       "path": "Industrial_V3_Staging/tag_map.json",
       "size": 969,
       "sha256": "aed0d82ce7aa899a55b5dcac7441f4de49dc9d5d07dcd54f61709469186598ca"
-    },
-    {
-      "path": "Industrial_V3_Staging/TEST_RESULTS.txt",
-      "size": 2983,
-      "sha256": "73c7a7e934a844868cf5ad5290b5e2fbff5fe59a58c7954671178972d21d7294"
     },
     {
       "path": "Industrial_V3_Staging/tests/test_cli.py",
@@ -961,6 +976,16 @@
       "sha256": "aa10300a355e4e31c39a72757495623c2c23c3ae9621a17708098ff3be471d9c"
     },
     {
+      "path": "LICENSE",
+      "size": 1069,
+      "sha256": "59a846105387965e76e844ac5aff0b370b7e7daa8fc283507cb5d437953fc25f"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "size": 1245,
+      "sha256": "f83fdcf9f19c65375ad653e79353e0e01ccf8ae38f791da3a9b835b6746d9d28"
+    },
+    {
       "path": "Media/SEIYTRON_LinkedIn_Project_Carousel.pdf",
       "size": 742878,
       "sha256": "d8551cf0ffa03c592201527aa55a926febd4a0176ec11ea21d1dd2e6d75f0610"
@@ -977,8 +1002,18 @@
     },
     {
       "path": "README.md",
-      "size": 6850,
-      "sha256": "29934cf054e4cc275e637d5b118c9976e2f0813a9a0997042e347c39647fd127"
+      "size": 7439,
+      "sha256": "9c8cb9fdd511793b1a4bd4b21c9f8a980ac4e310bc272c2d7ad6974ac1183184"
+    },
+    {
+      "path": "RESTORE.md",
+      "size": 3631,
+      "sha256": "f8506b2a86345b8ac16afedfc529389ba056ae01aaeeefd5352f311ef4a25151"
+    },
+    {
+      "path": "STAGE_MANIFEST.json",
+      "size": 55072,
+      "sha256": "5f6bd541a5a694a4849bb665e192237958ba36e677a03c0cbabcabcd1fc85701"
     },
     {
       "path": "Screenshots/01-hardened-control-room.png",
@@ -1111,66 +1146,6 @@
       "sha256": "4102dc240d6407995fa199b201deaf094dc2abcc95916e20c6ccb1893d01b621"
     },
     {
-      "path": "Screenshots/README.md",
-      "size": 803,
-      "sha256": "f2a71b8ad8f70cdc1694ae15a4aaf2106765de1e8b720481780816f23f8f4fbc"
-    },
-    {
-      "path": "Screenshots/SUPPLEMENT_MANIFEST.json",
-      "size": 8449,
-      "sha256": "6d6b0b8222fa9356ef756c68e357f9f5de4efa138037cdda2e4c2ab09cfb28f7"
-    },
-    {
-      "path": "STAGE_MANIFEST.json",
-      "size": 55072,
-      "sha256": "5f6bd541a5a694a4849bb665e192237958ba36e677a03c0cbabcabcd1fc85701"
-    },
-    {
-      "path": "Testing/Native_Trace/Measured_Recipe_Results.csv",
-      "size": 193,
-      "sha256": "75a053083deae6ecd2136f068260769e408e492b1b2ed01d5948f6e770d98c75"
-    },
-    {
-      "path": "Testing/Native_Trace/Native_Trace_Recording.csv",
-      "size": 17313,
-      "sha256": "eb84d79358e8dd10f95eece4120b7e15d7b28a11d2a47b5aac435640f23c9400"
-    },
-    {
-      "path": "Testing/README.md",
-      "size": 1448,
-      "sha256": "5ca3a424a55e569a30d83e0d7bfef0ea59bdcb85433194d39f2b5d90079679fd"
-    },
-    {
-      "path": "Testing/Screenshot_Inventory.json",
-      "size": 20852,
-      "sha256": "ad5f804a4fec74707f6614822d676015aa2bbe8ce6da7726fc98d9fbb21c009e"
-    },
-    {
-      "path": "Testing/Validation_Case_Register.json",
-      "size": 208542,
-      "sha256": "3399aa81978f5fafdc95c69f8e68e6a8f5c701256b93cdc7111dc435c0d166f3"
-    },
-    {
-      "path": "THIRD_PARTY_NOTICES.md",
-      "size": 650,
-      "sha256": "ad0e59c360aae81ee8ed5b9fdd036ac5e338c1dff961f8f0098eee927857f14a"
-    },
-    {
-      "path": "LICENSE",
-      "size": 1069,
-      "sha256": "59a846105387965e76e844ac5aff0b370b7e7daa8fc283507cb5d437953fc25f"
-    },
-    {
-      "path": "LICENSE_SCOPE.md",
-      "size": 1245,
-      "sha256": "f83fdcf9f19c65375ad653e79353e0e01ccf8ae38f791da3a9b835b6746d9d28"
-    },
-    {
-      "path": "RESTORE.md",
-      "size": 3631,
-      "sha256": "f8506b2a86345b8ac16afedfc529389ba056ae01aaeeefd5352f311ef4a25151"
-    },
-    {
       "path": "Screenshots/Historical_Live3D/Live3D_Actual_Running.png",
       "size": 266310,
       "sha256": "9b35fcfc6aeea8fda96f973471add16954a3bfc66c9165c3d3eb137b2aac53ab"
@@ -1199,6 +1174,46 @@
       "path": "Screenshots/Historical_Live3D/SHA256_MANIFEST.json",
       "size": 1695,
       "sha256": "0697e1387034c2d62e904d1f4a08b3935316a89264a3164c75f34f6e37a1ae66"
+    },
+    {
+      "path": "Screenshots/README.md",
+      "size": 803,
+      "sha256": "f2a71b8ad8f70cdc1694ae15a4aaf2106765de1e8b720481780816f23f8f4fbc"
+    },
+    {
+      "path": "Screenshots/SUPPLEMENT_MANIFEST.json",
+      "size": 8449,
+      "sha256": "6d6b0b8222fa9356ef756c68e357f9f5de4efa138037cdda2e4c2ab09cfb28f7"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 650,
+      "sha256": "ad0e59c360aae81ee8ed5b9fdd036ac5e338c1dff961f8f0098eee927857f14a"
+    },
+    {
+      "path": "Testing/Native_Trace/Measured_Recipe_Results.csv",
+      "size": 193,
+      "sha256": "75a053083deae6ecd2136f068260769e408e492b1b2ed01d5948f6e770d98c75"
+    },
+    {
+      "path": "Testing/Native_Trace/Native_Trace_Recording.csv",
+      "size": 17313,
+      "sha256": "eb84d79358e8dd10f95eece4120b7e15d7b28a11d2a47b5aac435640f23c9400"
+    },
+    {
+      "path": "Testing/README.md",
+      "size": 1448,
+      "sha256": "5ca3a424a55e569a30d83e0d7bfef0ea59bdcb85433194d39f2b5d90079679fd"
+    },
+    {
+      "path": "Testing/Screenshot_Inventory.json",
+      "size": 20852,
+      "sha256": "ad5f804a4fec74707f6614822d676015aa2bbe8ce6da7726fc98d9fbb21c009e"
+    },
+    {
+      "path": "Testing/Validation_Case_Register.json",
+      "size": 208542,
+      "sha256": "3399aa81978f5fafdc95c69f8e68e6a8f5c701256b93cdc7111dc435c0d166f3"
     }
   ],
   "manifest_self_excluded": true

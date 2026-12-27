@@ -1,0 +1,2 @@
+0403a55b326b78d1dad64873b7bb6bba17f6edeb077f133dfed8f0f4d302b373  SEIYTRON_Technical_Report_and_SOP_v1.0.md
+fbc88c2b9d0685560b3ac56d4c042d92d0c551602ffbe05933afd4a182ca72d2  SEIYTRON_Technical_Report_and_SOP_v1.0.pdf
