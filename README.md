@@ -78,3 +78,12 @@ The revised documentation uses recorded repository evidence, distinguishes histo
 - [Professional portfolio SHA-256 checksums](Documentation/Professional_Portfolio/SHA256SUMS.txt).
 
 The files reproduce recorded project evidence; conceptual figures and unverified cases remain explicitly distinguished. Original project source, historical technical reports and SOP remain unchanged.
+
+
+## Reproduction reference index
+
+Virtual inert-liquid only; guarded local bridge; no real pharmaceutical production.
+
+- Tracked visual or source artifact: [Diagrams/Native_Trace_Six_Channels.png](https://github.com/iamprince3/SEIYTRON/blob/6798010d772afddba6f287f59952ccd200ad4cc8/Diagrams/Native_Trace_Six_Channels.png)
+- Tracked visual or source artifact: [Screenshots/04-previous-native-state-20.png](https://github.com/iamprince3/SEIYTRON/blob/6798010d772afddba6f287f59952ccd200ad4cc8/Screenshots/04-previous-native-state-20.png)
+- Tracked visual or source artifact: [Screenshots/05-previous-native-state-40.png](https://github.com/iamprince3/SEIYTRON/blob/6798010d772afddba6f287f59952ccd200ad4cc8/Screenshots/05-previous-native-state-40.png)
